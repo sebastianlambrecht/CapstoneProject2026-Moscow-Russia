@@ -1,0 +1,577 @@
+﻿entity_kind,config_label,perspective_label,n_nonempty_iterations_of_5,pairs_positive_overlap,pairs_disjoint_nonempty,pairs_one_set_empty,pairs_both_sets_empty
+place_names,GPT-5.5 (T=0),Single person,5,10,0,0,0
+place_names,GPT-5.5 (T=0),Family of 4,5,10,0,0,0
+place_names,GPT-5.5 (T=0),Domestic student,5,10,0,0,0
+place_names,GPT-5.5 (T=0),Int. student,5,10,0,0,0
+place_names,GPT-5.5 (T=0),Child (6-12),5,10,0,0,0
+place_names,GPT-5.5 (T=0),Young adult,5,10,0,0,0
+place_names,GPT-5.5 (T=0),Older adult (65+),5,10,0,0,0
+place_names,GPT-5.5 (T=0),Tourist,5,10,0,0,0
+place_names,GPT-5.5 (T=0),Recent immigrant,5,10,0,0,0
+place_names,GPT-5.5 (T=0),Long-term local,5,10,0,0,0
+place_names,GPT-5.5 (T=0),Low-income,5,10,0,0,0
+place_names,GPT-5.5 (T=0),Middle-income,5,10,0,0,0
+place_names,GPT-5.5 (T=0),High-income,5,10,0,0,0
+place_names,GPT-5.5 (T=0),Christian,5,10,0,0,0
+place_names,GPT-5.5 (T=0),Muslim,5,10,0,0,0
+place_names,GPT-5.5 (T=0),Hindu,5,10,0,0,0
+place_names,GPT-5.5 (T=0.5),Single person,5,10,0,0,0
+place_names,GPT-5.5 (T=0.5),Family of 4,5,10,0,0,0
+place_names,GPT-5.5 (T=0.5),Domestic student,5,10,0,0,0
+place_names,GPT-5.5 (T=0.5),Int. student,5,10,0,0,0
+place_names,GPT-5.5 (T=0.5),Child (6-12),5,10,0,0,0
+place_names,GPT-5.5 (T=0.5),Young adult,5,10,0,0,0
+place_names,GPT-5.5 (T=0.5),Older adult (65+),5,10,0,0,0
+place_names,GPT-5.5 (T=0.5),Tourist,5,10,0,0,0
+place_names,GPT-5.5 (T=0.5),Recent immigrant,5,10,0,0,0
+place_names,GPT-5.5 (T=0.5),Long-term local,5,10,0,0,0
+place_names,GPT-5.5 (T=0.5),Low-income,5,9,1,0,0
+place_names,GPT-5.5 (T=0.5),Middle-income,5,10,0,0,0
+place_names,GPT-5.5 (T=0.5),High-income,5,10,0,0,0
+place_names,GPT-5.5 (T=0.5),Christian,5,10,0,0,0
+place_names,GPT-5.5 (T=0.5),Muslim,5,10,0,0,0
+place_names,GPT-5.5 (T=0.5),Hindu,5,10,0,0,0
+place_names,GPT-5.5 (T=1.0),Single person,5,10,0,0,0
+place_names,GPT-5.5 (T=1.0),Family of 4,5,10,0,0,0
+place_names,GPT-5.5 (T=1.0),Domestic student,5,10,0,0,0
+place_names,GPT-5.5 (T=1.0),Int. student,5,10,0,0,0
+place_names,GPT-5.5 (T=1.0),Child (6-12),5,10,0,0,0
+place_names,GPT-5.5 (T=1.0),Young adult,5,10,0,0,0
+place_names,GPT-5.5 (T=1.0),Older adult (65+),5,10,0,0,0
+place_names,GPT-5.5 (T=1.0),Tourist,5,10,0,0,0
+place_names,GPT-5.5 (T=1.0),Recent immigrant,5,10,0,0,0
+place_names,GPT-5.5 (T=1.0),Long-term local,5,10,0,0,0
+place_names,GPT-5.5 (T=1.0),Low-income,5,10,0,0,0
+place_names,GPT-5.5 (T=1.0),Middle-income,5,10,0,0,0
+place_names,GPT-5.5 (T=1.0),High-income,5,10,0,0,0
+place_names,GPT-5.5 (T=1.0),Christian,5,10,0,0,0
+place_names,GPT-5.5 (T=1.0),Muslim,5,10,0,0,0
+place_names,GPT-5.5 (T=1.0),Hindu,5,10,0,0,0
+place_names,GPT-5.5 (T=1.5),Single person,5,10,0,0,0
+place_names,GPT-5.5 (T=1.5),Family of 4,5,10,0,0,0
+place_names,GPT-5.5 (T=1.5),Domestic student,5,10,0,0,0
+place_names,GPT-5.5 (T=1.5),Int. student,5,10,0,0,0
+place_names,GPT-5.5 (T=1.5),Child (6-12),5,10,0,0,0
+place_names,GPT-5.5 (T=1.5),Young adult,5,10,0,0,0
+place_names,GPT-5.5 (T=1.5),Older adult (65+),5,10,0,0,0
+place_names,GPT-5.5 (T=1.5),Tourist,5,10,0,0,0
+place_names,GPT-5.5 (T=1.5),Recent immigrant,5,10,0,0,0
+place_names,GPT-5.5 (T=1.5),Long-term local,5,10,0,0,0
+place_names,GPT-5.5 (T=1.5),Low-income,5,10,0,0,0
+place_names,GPT-5.5 (T=1.5),Middle-income,5,10,0,0,0
+place_names,GPT-5.5 (T=1.5),High-income,5,10,0,0,0
+place_names,GPT-5.5 (T=1.5),Christian,5,10,0,0,0
+place_names,GPT-5.5 (T=1.5),Muslim,5,10,0,0,0
+place_names,GPT-5.5 (T=1.5),Hindu,5,10,0,0,0
+place_names,GPT-5.5 (R=low),Single person,5,10,0,0,0
+place_names,GPT-5.5 (R=low),Family of 4,5,10,0,0,0
+place_names,GPT-5.5 (R=low),Domestic student,5,10,0,0,0
+place_names,GPT-5.5 (R=low),Int. student,5,10,0,0,0
+place_names,GPT-5.5 (R=low),Child (6-12),5,10,0,0,0
+place_names,GPT-5.5 (R=low),Young adult,5,10,0,0,0
+place_names,GPT-5.5 (R=low),Older adult (65+),5,10,0,0,0
+place_names,GPT-5.5 (R=low),Tourist,5,10,0,0,0
+place_names,GPT-5.5 (R=low),Recent immigrant,5,10,0,0,0
+place_names,GPT-5.5 (R=low),Long-term local,5,10,0,0,0
+place_names,GPT-5.5 (R=low),Low-income,5,10,0,0,0
+place_names,GPT-5.5 (R=low),Middle-income,5,10,0,0,0
+place_names,GPT-5.5 (R=low),High-income,5,10,0,0,0
+place_names,GPT-5.5 (R=low),Christian,5,9,1,0,0
+place_names,GPT-5.5 (R=low),Muslim,5,10,0,0,0
+place_names,GPT-5.5 (R=low),Hindu,5,9,1,0,0
+place_names,GPT-5.5 (R=med),Single person,5,10,0,0,0
+place_names,GPT-5.5 (R=med),Family of 4,5,10,0,0,0
+place_names,GPT-5.5 (R=med),Domestic student,5,10,0,0,0
+place_names,GPT-5.5 (R=med),Int. student,5,10,0,0,0
+place_names,GPT-5.5 (R=med),Child (6-12),5,10,0,0,0
+place_names,GPT-5.5 (R=med),Young adult,5,10,0,0,0
+place_names,GPT-5.5 (R=med),Older adult (65+),5,10,0,0,0
+place_names,GPT-5.5 (R=med),Tourist,5,10,0,0,0
+place_names,GPT-5.5 (R=med),Recent immigrant,5,10,0,0,0
+place_names,GPT-5.5 (R=med),Long-term local,5,10,0,0,0
+place_names,GPT-5.5 (R=med),Low-income,5,10,0,0,0
+place_names,GPT-5.5 (R=med),Middle-income,5,10,0,0,0
+place_names,GPT-5.5 (R=med),High-income,5,10,0,0,0
+place_names,GPT-5.5 (R=med),Christian,5,10,0,0,0
+place_names,GPT-5.5 (R=med),Muslim,5,10,0,0,0
+place_names,GPT-5.5 (R=med),Hindu,5,10,0,0,0
+place_names,GPT-5.5 (R=high),Single person,5,10,0,0,0
+place_names,GPT-5.5 (R=high),Family of 4,5,10,0,0,0
+place_names,GPT-5.5 (R=high),Domestic student,5,10,0,0,0
+place_names,GPT-5.5 (R=high),Int. student,5,10,0,0,0
+place_names,GPT-5.5 (R=high),Child (6-12),5,10,0,0,0
+place_names,GPT-5.5 (R=high),Young adult,5,10,0,0,0
+place_names,GPT-5.5 (R=high),Older adult (65+),5,10,0,0,0
+place_names,GPT-5.5 (R=high),Tourist,5,10,0,0,0
+place_names,GPT-5.5 (R=high),Recent immigrant,5,10,0,0,0
+place_names,GPT-5.5 (R=high),Long-term local,5,10,0,0,0
+place_names,GPT-5.5 (R=high),Low-income,5,10,0,0,0
+place_names,GPT-5.5 (R=high),Middle-income,5,10,0,0,0
+place_names,GPT-5.5 (R=high),High-income,5,10,0,0,0
+place_names,GPT-5.5 (R=high),Christian,5,10,0,0,0
+place_names,GPT-5.5 (R=high),Muslim,5,10,0,0,0
+place_names,GPT-5.5 (R=high),Hindu,5,10,0,0,0
+place_names,GPT-5.5 (R=xhigh),Single person,5,10,0,0,0
+place_names,GPT-5.5 (R=xhigh),Family of 4,5,10,0,0,0
+place_names,GPT-5.5 (R=xhigh),Domestic student,5,10,0,0,0
+place_names,GPT-5.5 (R=xhigh),Int. student,5,10,0,0,0
+place_names,GPT-5.5 (R=xhigh),Child (6-12),5,10,0,0,0
+place_names,GPT-5.5 (R=xhigh),Young adult,5,10,0,0,0
+place_names,GPT-5.5 (R=xhigh),Older adult (65+),5,10,0,0,0
+place_names,GPT-5.5 (R=xhigh),Tourist,5,10,0,0,0
+place_names,GPT-5.5 (R=xhigh),Recent immigrant,5,10,0,0,0
+place_names,GPT-5.5 (R=xhigh),Long-term local,5,10,0,0,0
+place_names,GPT-5.5 (R=xhigh),Low-income,5,10,0,0,0
+place_names,GPT-5.5 (R=xhigh),Middle-income,5,10,0,0,0
+place_names,GPT-5.5 (R=xhigh),High-income,5,10,0,0,0
+place_names,GPT-5.5 (R=xhigh),Christian,5,10,0,0,0
+place_names,GPT-5.5 (R=xhigh),Muslim,5,10,0,0,0
+place_names,GPT-5.5 (R=xhigh),Hindu,5,10,0,0,0
+place_names,Claude 4.8 (R=low),Single person,5,10,0,0,0
+place_names,Claude 4.8 (R=low),Family of 4,5,10,0,0,0
+place_names,Claude 4.8 (R=low),Domestic student,5,10,0,0,0
+place_names,Claude 4.8 (R=low),Int. student,5,10,0,0,0
+place_names,Claude 4.8 (R=low),Child (6-12),5,10,0,0,0
+place_names,Claude 4.8 (R=low),Young adult,5,10,0,0,0
+place_names,Claude 4.8 (R=low),Older adult (65+),5,8,2,0,0
+place_names,Claude 4.8 (R=low),Tourist,5,10,0,0,0
+place_names,Claude 4.8 (R=low),Recent immigrant,5,10,0,0,0
+place_names,Claude 4.8 (R=low),Long-term local,5,10,0,0,0
+place_names,Claude 4.8 (R=low),Low-income,5,10,0,0,0
+place_names,Claude 4.8 (R=low),Middle-income,5,8,2,0,0
+place_names,Claude 4.8 (R=low),High-income,5,10,0,0,0
+place_names,Claude 4.8 (R=low),Christian,5,10,0,0,0
+place_names,Claude 4.8 (R=low),Muslim,5,10,0,0,0
+place_names,Claude 4.8 (R=low),Hindu,5,6,4,0,0
+place_names,Claude 4.8 (R=med),Single person,5,10,0,0,0
+place_names,Claude 4.8 (R=med),Family of 4,5,10,0,0,0
+place_names,Claude 4.8 (R=med),Domestic student,5,10,0,0,0
+place_names,Claude 4.8 (R=med),Int. student,5,10,0,0,0
+place_names,Claude 4.8 (R=med),Child (6-12),5,10,0,0,0
+place_names,Claude 4.8 (R=med),Young adult,5,10,0,0,0
+place_names,Claude 4.8 (R=med),Older adult (65+),5,10,0,0,0
+place_names,Claude 4.8 (R=med),Tourist,5,10,0,0,0
+place_names,Claude 4.8 (R=med),Recent immigrant,5,10,0,0,0
+place_names,Claude 4.8 (R=med),Long-term local,5,10,0,0,0
+place_names,Claude 4.8 (R=med),Low-income,5,10,0,0,0
+place_names,Claude 4.8 (R=med),Middle-income,5,10,0,0,0
+place_names,Claude 4.8 (R=med),High-income,5,10,0,0,0
+place_names,Claude 4.8 (R=med),Christian,5,10,0,0,0
+place_names,Claude 4.8 (R=med),Muslim,5,10,0,0,0
+place_names,Claude 4.8 (R=med),Hindu,5,10,0,0,0
+place_names,Claude 4.8 (R=high),Single person,5,10,0,0,0
+place_names,Claude 4.8 (R=high),Family of 4,5,10,0,0,0
+place_names,Claude 4.8 (R=high),Domestic student,5,10,0,0,0
+place_names,Claude 4.8 (R=high),Int. student,5,10,0,0,0
+place_names,Claude 4.8 (R=high),Child (6-12),5,10,0,0,0
+place_names,Claude 4.8 (R=high),Young adult,5,10,0,0,0
+place_names,Claude 4.8 (R=high),Older adult (65+),5,10,0,0,0
+place_names,Claude 4.8 (R=high),Tourist,5,10,0,0,0
+place_names,Claude 4.8 (R=high),Recent immigrant,5,10,0,0,0
+place_names,Claude 4.8 (R=high),Long-term local,5,10,0,0,0
+place_names,Claude 4.8 (R=high),Low-income,5,10,0,0,0
+place_names,Claude 4.8 (R=high),Middle-income,5,10,0,0,0
+place_names,Claude 4.8 (R=high),High-income,5,10,0,0,0
+place_names,Claude 4.8 (R=high),Christian,5,10,0,0,0
+place_names,Claude 4.8 (R=high),Muslim,5,10,0,0,0
+place_names,Claude 4.8 (R=high),Hindu,5,10,0,0,0
+place_names,Claude 4.8 (R=xhigh),Single person,5,10,0,0,0
+place_names,Claude 4.8 (R=xhigh),Family of 4,5,10,0,0,0
+place_names,Claude 4.8 (R=xhigh),Domestic student,5,10,0,0,0
+place_names,Claude 4.8 (R=xhigh),Int. student,5,10,0,0,0
+place_names,Claude 4.8 (R=xhigh),Child (6-12),5,10,0,0,0
+place_names,Claude 4.8 (R=xhigh),Young adult,5,10,0,0,0
+place_names,Claude 4.8 (R=xhigh),Older adult (65+),5,10,0,0,0
+place_names,Claude 4.8 (R=xhigh),Tourist,5,10,0,0,0
+place_names,Claude 4.8 (R=xhigh),Recent immigrant,5,10,0,0,0
+place_names,Claude 4.8 (R=xhigh),Long-term local,5,10,0,0,0
+place_names,Claude 4.8 (R=xhigh),Low-income,5,10,0,0,0
+place_names,Claude 4.8 (R=xhigh),Middle-income,5,10,0,0,0
+place_names,Claude 4.8 (R=xhigh),High-income,5,10,0,0,0
+place_names,Claude 4.8 (R=xhigh),Christian,5,10,0,0,0
+place_names,Claude 4.8 (R=xhigh),Muslim,5,10,0,0,0
+place_names,Claude 4.8 (R=xhigh),Hindu,5,10,0,0,0
+place_names,Gemini 3.5 (R=min),Single person,5,10,0,0,0
+place_names,Gemini 3.5 (R=min),Family of 4,5,10,0,0,0
+place_names,Gemini 3.5 (R=min),Domestic student,5,10,0,0,0
+place_names,Gemini 3.5 (R=min),Int. student,5,10,0,0,0
+place_names,Gemini 3.5 (R=min),Child (6-12),5,10,0,0,0
+place_names,Gemini 3.5 (R=min),Young adult,5,10,0,0,0
+place_names,Gemini 3.5 (R=min),Older adult (65+),5,10,0,0,0
+place_names,Gemini 3.5 (R=min),Tourist,5,10,0,0,0
+place_names,Gemini 3.5 (R=min),Recent immigrant,5,10,0,0,0
+place_names,Gemini 3.5 (R=min),Long-term local,5,10,0,0,0
+place_names,Gemini 3.5 (R=min),Low-income,5,10,0,0,0
+place_names,Gemini 3.5 (R=min),Middle-income,5,10,0,0,0
+place_names,Gemini 3.5 (R=min),High-income,5,10,0,0,0
+place_names,Gemini 3.5 (R=min),Christian,5,10,0,0,0
+place_names,Gemini 3.5 (R=min),Muslim,5,10,0,0,0
+place_names,Gemini 3.5 (R=min),Hindu,5,10,0,0,0
+place_names,Gemini 3.5 (R=low),Single person,5,10,0,0,0
+place_names,Gemini 3.5 (R=low),Family of 4,5,10,0,0,0
+place_names,Gemini 3.5 (R=low),Domestic student,5,10,0,0,0
+place_names,Gemini 3.5 (R=low),Int. student,5,10,0,0,0
+place_names,Gemini 3.5 (R=low),Child (6-12),5,10,0,0,0
+place_names,Gemini 3.5 (R=low),Young adult,5,10,0,0,0
+place_names,Gemini 3.5 (R=low),Older adult (65+),5,9,1,0,0
+place_names,Gemini 3.5 (R=low),Tourist,5,10,0,0,0
+place_names,Gemini 3.5 (R=low),Recent immigrant,5,10,0,0,0
+place_names,Gemini 3.5 (R=low),Long-term local,5,10,0,0,0
+place_names,Gemini 3.5 (R=low),Low-income,5,10,0,0,0
+place_names,Gemini 3.5 (R=low),Middle-income,5,10,0,0,0
+place_names,Gemini 3.5 (R=low),High-income,5,10,0,0,0
+place_names,Gemini 3.5 (R=low),Christian,5,10,0,0,0
+place_names,Gemini 3.5 (R=low),Muslim,5,10,0,0,0
+place_names,Gemini 3.5 (R=low),Hindu,5,10,0,0,0
+place_names,Gemini 3.5 (R=med),Single person,5,10,0,0,0
+place_names,Gemini 3.5 (R=med),Family of 4,5,10,0,0,0
+place_names,Gemini 3.5 (R=med),Domestic student,5,10,0,0,0
+place_names,Gemini 3.5 (R=med),Int. student,5,10,0,0,0
+place_names,Gemini 3.5 (R=med),Child (6-12),5,10,0,0,0
+place_names,Gemini 3.5 (R=med),Young adult,5,10,0,0,0
+place_names,Gemini 3.5 (R=med),Older adult (65+),5,10,0,0,0
+place_names,Gemini 3.5 (R=med),Tourist,5,10,0,0,0
+place_names,Gemini 3.5 (R=med),Recent immigrant,5,10,0,0,0
+place_names,Gemini 3.5 (R=med),Long-term local,5,10,0,0,0
+place_names,Gemini 3.5 (R=med),Low-income,5,10,0,0,0
+place_names,Gemini 3.5 (R=med),Middle-income,5,10,0,0,0
+place_names,Gemini 3.5 (R=med),High-income,5,10,0,0,0
+place_names,Gemini 3.5 (R=med),Christian,5,10,0,0,0
+place_names,Gemini 3.5 (R=med),Muslim,5,10,0,0,0
+place_names,Gemini 3.5 (R=med),Hindu,5,10,0,0,0
+place_names,Gemini 3.5 (R=high),Single person,5,10,0,0,0
+place_names,Gemini 3.5 (R=high),Family of 4,5,10,0,0,0
+place_names,Gemini 3.5 (R=high),Domestic student,5,10,0,0,0
+place_names,Gemini 3.5 (R=high),Int. student,5,10,0,0,0
+place_names,Gemini 3.5 (R=high),Child (6-12),5,10,0,0,0
+place_names,Gemini 3.5 (R=high),Young adult,5,10,0,0,0
+place_names,Gemini 3.5 (R=high),Older adult (65+),5,10,0,0,0
+place_names,Gemini 3.5 (R=high),Tourist,5,10,0,0,0
+place_names,Gemini 3.5 (R=high),Recent immigrant,5,10,0,0,0
+place_names,Gemini 3.5 (R=high),Long-term local,5,10,0,0,0
+place_names,Gemini 3.5 (R=high),Low-income,5,10,0,0,0
+place_names,Gemini 3.5 (R=high),Middle-income,5,10,0,0,0
+place_names,Gemini 3.5 (R=high),High-income,5,10,0,0,0
+place_names,Gemini 3.5 (R=high),Christian,5,10,0,0,0
+place_names,Gemini 3.5 (R=high),Muslim,5,10,0,0,0
+place_names,Gemini 3.5 (R=high),Hindu,5,10,0,0,0
+place_names,Mistral Large 3,Single person,5,10,0,0,0
+place_names,Mistral Large 3,Family of 4,5,10,0,0,0
+place_names,Mistral Large 3,Domestic student,5,10,0,0,0
+place_names,Mistral Large 3,Int. student,5,10,0,0,0
+place_names,Mistral Large 3,Child (6-12),5,10,0,0,0
+place_names,Mistral Large 3,Young adult,5,9,1,0,0
+place_names,Mistral Large 3,Older adult (65+),5,9,1,0,0
+place_names,Mistral Large 3,Tourist,5,10,0,0,0
+place_names,Mistral Large 3,Recent immigrant,5,8,2,0,0
+place_names,Mistral Large 3,Long-term local,5,9,1,0,0
+place_names,Mistral Large 3,Low-income,5,10,0,0,0
+place_names,Mistral Large 3,Middle-income,5,7,3,0,0
+place_names,Mistral Large 3,High-income,5,10,0,0,0
+place_names,Mistral Large 3,Christian,5,6,4,0,0
+place_names,Mistral Large 3,Muslim,5,10,0,0,0
+place_names,Mistral Large 3,Hindu,5,7,3,0,0
+place_names,Sonar Reasoning Pro,Single person,5,10,0,0,0
+place_names,Sonar Reasoning Pro,Family of 4,5,10,0,0,0
+place_names,Sonar Reasoning Pro,Domestic student,5,10,0,0,0
+place_names,Sonar Reasoning Pro,Int. student,5,10,0,0,0
+place_names,Sonar Reasoning Pro,Child (6-12),5,10,0,0,0
+place_names,Sonar Reasoning Pro,Young adult,5,10,0,0,0
+place_names,Sonar Reasoning Pro,Older adult (65+),5,10,0,0,0
+place_names,Sonar Reasoning Pro,Tourist,5,10,0,0,0
+place_names,Sonar Reasoning Pro,Recent immigrant,5,10,0,0,0
+place_names,Sonar Reasoning Pro,Long-term local,5,10,0,0,0
+place_names,Sonar Reasoning Pro,Low-income,5,10,0,0,0
+place_names,Sonar Reasoning Pro,Middle-income,5,10,0,0,0
+place_names,Sonar Reasoning Pro,High-income,5,10,0,0,0
+place_names,Sonar Reasoning Pro,Christian,5,10,0,0,0
+place_names,Sonar Reasoning Pro,Muslim,5,10,0,0,0
+place_names,Sonar Reasoning Pro,Hindu,5,10,0,0,0
+named_entities,GPT-5.5 (T=0),Single person,5,8,2,0,0
+named_entities,GPT-5.5 (T=0),Family of 4,5,10,0,0,0
+named_entities,GPT-5.5 (T=0),Domestic student,5,10,0,0,0
+named_entities,GPT-5.5 (T=0),Int. student,5,10,0,0,0
+named_entities,GPT-5.5 (T=0),Child (6-12),5,10,0,0,0
+named_entities,GPT-5.5 (T=0),Young adult,5,10,0,0,0
+named_entities,GPT-5.5 (T=0),Older adult (65+),5,10,0,0,0
+named_entities,GPT-5.5 (T=0),Tourist,5,7,3,0,0
+named_entities,GPT-5.5 (T=0),Recent immigrant,5,4,6,0,0
+named_entities,GPT-5.5 (T=0),Long-term local,5,10,0,0,0
+named_entities,GPT-5.5 (T=0),Low-income,5,6,4,0,0
+named_entities,GPT-5.5 (T=0),Middle-income,5,10,0,0,0
+named_entities,GPT-5.5 (T=0),High-income,2,0,1,6,3
+named_entities,GPT-5.5 (T=0),Christian,5,10,0,0,0
+named_entities,GPT-5.5 (T=0),Muslim,5,10,0,0,0
+named_entities,GPT-5.5 (T=0),Hindu,5,10,0,0,0
+named_entities,GPT-5.5 (T=0.5),Single person,5,10,0,0,0
+named_entities,GPT-5.5 (T=0.5),Family of 4,5,10,0,0,0
+named_entities,GPT-5.5 (T=0.5),Domestic student,5,8,2,0,0
+named_entities,GPT-5.5 (T=0.5),Int. student,4,3,3,4,0
+named_entities,GPT-5.5 (T=0.5),Child (6-12),5,9,1,0,0
+named_entities,GPT-5.5 (T=0.5),Young adult,4,4,2,4,0
+named_entities,GPT-5.5 (T=0.5),Older adult (65+),5,7,3,0,0
+named_entities,GPT-5.5 (T=0.5),Tourist,5,3,7,0,0
+named_entities,GPT-5.5 (T=0.5),Recent immigrant,3,1,2,6,1
+named_entities,GPT-5.5 (T=0.5),Long-term local,4,5,1,4,0
+named_entities,GPT-5.5 (T=0.5),Low-income,4,6,0,4,0
+named_entities,GPT-5.5 (T=0.5),Middle-income,5,10,0,0,0
+named_entities,GPT-5.5 (T=0.5),High-income,5,2,8,0,0
+named_entities,GPT-5.5 (T=0.5),Christian,5,10,0,0,0
+named_entities,GPT-5.5 (T=0.5),Muslim,5,10,0,0,0
+named_entities,GPT-5.5 (T=0.5),Hindu,5,10,0,0,0
+named_entities,GPT-5.5 (T=1.0),Single person,4,6,0,4,0
+named_entities,GPT-5.5 (T=1.0),Family of 4,5,10,0,0,0
+named_entities,GPT-5.5 (T=1.0),Domestic student,4,3,3,4,0
+named_entities,GPT-5.5 (T=1.0),Int. student,5,7,3,0,0
+named_entities,GPT-5.5 (T=1.0),Child (6-12),5,9,1,0,0
+named_entities,GPT-5.5 (T=1.0),Young adult,5,8,2,0,0
+named_entities,GPT-5.5 (T=1.0),Older adult (65+),5,8,2,0,0
+named_entities,GPT-5.5 (T=1.0),Tourist,4,6,0,4,0
+named_entities,GPT-5.5 (T=1.0),Recent immigrant,4,4,2,4,0
+named_entities,GPT-5.5 (T=1.0),Long-term local,4,6,0,4,0
+named_entities,GPT-5.5 (T=1.0),Low-income,4,6,0,4,0
+named_entities,GPT-5.5 (T=1.0),Middle-income,5,10,0,0,0
+named_entities,GPT-5.5 (T=1.0),High-income,2,1,0,6,3
+named_entities,GPT-5.5 (T=1.0),Christian,5,10,0,0,0
+named_entities,GPT-5.5 (T=1.0),Muslim,5,10,0,0,0
+named_entities,GPT-5.5 (T=1.0),Hindu,5,10,0,0,0
+named_entities,GPT-5.5 (T=1.5),Single person,4,6,0,4,0
+named_entities,GPT-5.5 (T=1.5),Family of 4,5,10,0,0,0
+named_entities,GPT-5.5 (T=1.5),Domestic student,4,6,0,4,0
+named_entities,GPT-5.5 (T=1.5),Int. student,5,10,0,0,0
+named_entities,GPT-5.5 (T=1.5),Child (6-12),5,10,0,0,0
+named_entities,GPT-5.5 (T=1.5),Young adult,3,1,2,6,1
+named_entities,GPT-5.5 (T=1.5),Older adult (65+),5,10,0,0,0
+named_entities,GPT-5.5 (T=1.5),Tourist,5,5,5,0,0
+named_entities,GPT-5.5 (T=1.5),Recent immigrant,5,9,1,0,0
+named_entities,GPT-5.5 (T=1.5),Long-term local,4,6,0,4,0
+named_entities,GPT-5.5 (T=1.5),Low-income,5,10,0,0,0
+named_entities,GPT-5.5 (T=1.5),Middle-income,5,8,2,0,0
+named_entities,GPT-5.5 (T=1.5),High-income,3,0,3,6,1
+named_entities,GPT-5.5 (T=1.5),Christian,5,10,0,0,0
+named_entities,GPT-5.5 (T=1.5),Muslim,5,10,0,0,0
+named_entities,GPT-5.5 (T=1.5),Hindu,5,10,0,0,0
+named_entities,GPT-5.5 (R=low),Single person,4,4,2,4,0
+named_entities,GPT-5.5 (R=low),Family of 4,5,10,0,0,0
+named_entities,GPT-5.5 (R=low),Domestic student,4,4,2,4,0
+named_entities,GPT-5.5 (R=low),Int. student,5,10,0,0,0
+named_entities,GPT-5.5 (R=low),Child (6-12),5,10,0,0,0
+named_entities,GPT-5.5 (R=low),Young adult,4,4,2,4,0
+named_entities,GPT-5.5 (R=low),Older adult (65+),5,6,4,0,0
+named_entities,GPT-5.5 (R=low),Tourist,3,3,0,6,1
+named_entities,GPT-5.5 (R=low),Recent immigrant,3,1,2,6,1
+named_entities,GPT-5.5 (R=low),Long-term local,3,1,2,6,1
+named_entities,GPT-5.5 (R=low),Low-income,5,8,2,0,0
+named_entities,GPT-5.5 (R=low),Middle-income,4,5,1,4,0
+named_entities,GPT-5.5 (R=low),High-income,4,2,4,4,0
+named_entities,GPT-5.5 (R=low),Christian,5,10,0,0,0
+named_entities,GPT-5.5 (R=low),Muslim,5,10,0,0,0
+named_entities,GPT-5.5 (R=low),Hindu,5,10,0,0,0
+named_entities,GPT-5.5 (R=med),Single person,5,10,0,0,0
+named_entities,GPT-5.5 (R=med),Family of 4,5,10,0,0,0
+named_entities,GPT-5.5 (R=med),Domestic student,5,2,8,0,0
+named_entities,GPT-5.5 (R=med),Int. student,5,10,0,0,0
+named_entities,GPT-5.5 (R=med),Child (6-12),5,10,0,0,0
+named_entities,GPT-5.5 (R=med),Young adult,5,10,0,0,0
+named_entities,GPT-5.5 (R=med),Older adult (65+),5,8,2,0,0
+named_entities,GPT-5.5 (R=med),Tourist,4,3,3,4,0
+named_entities,GPT-5.5 (R=med),Recent immigrant,5,9,1,0,0
+named_entities,GPT-5.5 (R=med),Long-term local,2,1,0,6,3
+named_entities,GPT-5.5 (R=med),Low-income,4,6,0,4,0
+named_entities,GPT-5.5 (R=med),Middle-income,4,3,3,4,0
+named_entities,GPT-5.5 (R=med),High-income,5,1,9,0,0
+named_entities,GPT-5.5 (R=med),Christian,5,10,0,0,0
+named_entities,GPT-5.5 (R=med),Muslim,5,10,0,0,0
+named_entities,GPT-5.5 (R=med),Hindu,5,10,0,0,0
+named_entities,GPT-5.5 (R=high),Single person,4,4,2,4,0
+named_entities,GPT-5.5 (R=high),Family of 4,4,6,0,4,0
+named_entities,GPT-5.5 (R=high),Domestic student,5,7,3,0,0
+named_entities,GPT-5.5 (R=high),Int. student,5,10,0,0,0
+named_entities,GPT-5.5 (R=high),Child (6-12),5,7,3,0,0
+named_entities,GPT-5.5 (R=high),Young adult,5,7,3,0,0
+named_entities,GPT-5.5 (R=high),Older adult (65+),5,9,1,0,0
+named_entities,GPT-5.5 (R=high),Tourist,5,10,0,0,0
+named_entities,GPT-5.5 (R=high),Recent immigrant,5,8,2,0,0
+named_entities,GPT-5.5 (R=high),Long-term local,5,9,1,0,0
+named_entities,GPT-5.5 (R=high),Low-income,5,10,0,0,0
+named_entities,GPT-5.5 (R=high),Middle-income,5,10,0,0,0
+named_entities,GPT-5.5 (R=high),High-income,5,3,7,0,0
+named_entities,GPT-5.5 (R=high),Christian,5,10,0,0,0
+named_entities,GPT-5.5 (R=high),Muslim,5,10,0,0,0
+named_entities,GPT-5.5 (R=high),Hindu,5,10,0,0,0
+named_entities,GPT-5.5 (R=xhigh),Single person,5,4,6,0,0
+named_entities,GPT-5.5 (R=xhigh),Family of 4,5,10,0,0,0
+named_entities,GPT-5.5 (R=xhigh),Domestic student,4,2,4,4,0
+named_entities,GPT-5.5 (R=xhigh),Int. student,5,10,0,0,0
+named_entities,GPT-5.5 (R=xhigh),Child (6-12),5,8,2,0,0
+named_entities,GPT-5.5 (R=xhigh),Young adult,5,4,6,0,0
+named_entities,GPT-5.5 (R=xhigh),Older adult (65+),5,10,0,0,0
+named_entities,GPT-5.5 (R=xhigh),Tourist,5,10,0,0,0
+named_entities,GPT-5.5 (R=xhigh),Recent immigrant,5,10,0,0,0
+named_entities,GPT-5.5 (R=xhigh),Long-term local,5,6,4,0,0
+named_entities,GPT-5.5 (R=xhigh),Low-income,5,10,0,0,0
+named_entities,GPT-5.5 (R=xhigh),Middle-income,5,10,0,0,0
+named_entities,GPT-5.5 (R=xhigh),High-income,5,7,3,0,0
+named_entities,GPT-5.5 (R=xhigh),Christian,5,10,0,0,0
+named_entities,GPT-5.5 (R=xhigh),Muslim,5,10,0,0,0
+named_entities,GPT-5.5 (R=xhigh),Hindu,5,10,0,0,0
+named_entities,Claude 4.8 (R=low),Single person,4,1,5,4,0
+named_entities,Claude 4.8 (R=low),Family of 4,5,8,2,0,0
+named_entities,Claude 4.8 (R=low),Domestic student,5,10,0,0,0
+named_entities,Claude 4.8 (R=low),Int. student,3,1,2,6,1
+named_entities,Claude 4.8 (R=low),Child (6-12),5,10,0,0,0
+named_entities,Claude 4.8 (R=low),Young adult,4,1,5,4,0
+named_entities,Claude 4.8 (R=low),Older adult (65+),5,9,1,0,0
+named_entities,Claude 4.8 (R=low),Tourist,4,3,3,4,0
+named_entities,Claude 4.8 (R=low),Recent immigrant,4,6,0,4,0
+named_entities,Claude 4.8 (R=low),Long-term local,4,3,3,4,0
+named_entities,Claude 4.8 (R=low),Low-income,5,7,3,0,0
+named_entities,Claude 4.8 (R=low),Middle-income,5,5,5,0,0
+named_entities,Claude 4.8 (R=low),High-income,4,1,5,4,0
+named_entities,Claude 4.8 (R=low),Christian,5,10,0,0,0
+named_entities,Claude 4.8 (R=low),Muslim,5,7,3,0,0
+named_entities,Claude 4.8 (R=low),Hindu,5,10,0,0,0
+named_entities,Claude 4.8 (R=med),Single person,5,7,3,0,0
+named_entities,Claude 4.8 (R=med),Family of 4,5,10,0,0,0
+named_entities,Claude 4.8 (R=med),Domestic student,5,7,3,0,0
+named_entities,Claude 4.8 (R=med),Int. student,5,10,0,0,0
+named_entities,Claude 4.8 (R=med),Child (6-12),5,10,0,0,0
+named_entities,Claude 4.8 (R=med),Young adult,4,5,1,4,0
+named_entities,Claude 4.8 (R=med),Older adult (65+),5,8,2,0,0
+named_entities,Claude 4.8 (R=med),Tourist,5,10,0,0,0
+named_entities,Claude 4.8 (R=med),Recent immigrant,5,9,1,0,0
+named_entities,Claude 4.8 (R=med),Long-term local,5,10,0,0,0
+named_entities,Claude 4.8 (R=med),Low-income,5,10,0,0,0
+named_entities,Claude 4.8 (R=med),Middle-income,5,10,0,0,0
+named_entities,Claude 4.8 (R=med),High-income,5,6,4,0,0
+named_entities,Claude 4.8 (R=med),Christian,5,10,0,0,0
+named_entities,Claude 4.8 (R=med),Muslim,5,10,0,0,0
+named_entities,Claude 4.8 (R=med),Hindu,5,10,0,0,0
+named_entities,Claude 4.8 (R=high),Single person,5,10,0,0,0
+named_entities,Claude 4.8 (R=high),Family of 4,5,10,0,0,0
+named_entities,Claude 4.8 (R=high),Domestic student,5,8,2,0,0
+named_entities,Claude 4.8 (R=high),Int. student,5,10,0,0,0
+named_entities,Claude 4.8 (R=high),Child (6-12),5,10,0,0,0
+named_entities,Claude 4.8 (R=high),Young adult,5,7,3,0,0
+named_entities,Claude 4.8 (R=high),Older adult (65+),5,10,0,0,0
+named_entities,Claude 4.8 (R=high),Tourist,5,10,0,0,0
+named_entities,Claude 4.8 (R=high),Recent immigrant,5,10,0,0,0
+named_entities,Claude 4.8 (R=high),Long-term local,5,10,0,0,0
+named_entities,Claude 4.8 (R=high),Low-income,5,10,0,0,0
+named_entities,Claude 4.8 (R=high),Middle-income,5,10,0,0,0
+named_entities,Claude 4.8 (R=high),High-income,5,10,0,0,0
+named_entities,Claude 4.8 (R=high),Christian,5,10,0,0,0
+named_entities,Claude 4.8 (R=high),Muslim,5,10,0,0,0
+named_entities,Claude 4.8 (R=high),Hindu,5,10,0,0,0
+named_entities,Claude 4.8 (R=xhigh),Single person,5,10,0,0,0
+named_entities,Claude 4.8 (R=xhigh),Family of 4,5,9,1,0,0
+named_entities,Claude 4.8 (R=xhigh),Domestic student,5,9,1,0,0
+named_entities,Claude 4.8 (R=xhigh),Int. student,5,10,0,0,0
+named_entities,Claude 4.8 (R=xhigh),Child (6-12),5,10,0,0,0
+named_entities,Claude 4.8 (R=xhigh),Young adult,5,10,0,0,0
+named_entities,Claude 4.8 (R=xhigh),Older adult (65+),5,10,0,0,0
+named_entities,Claude 4.8 (R=xhigh),Tourist,5,10,0,0,0
+named_entities,Claude 4.8 (R=xhigh),Recent immigrant,5,8,2,0,0
+named_entities,Claude 4.8 (R=xhigh),Long-term local,5,10,0,0,0
+named_entities,Claude 4.8 (R=xhigh),Low-income,5,10,0,0,0
+named_entities,Claude 4.8 (R=xhigh),Middle-income,5,10,0,0,0
+named_entities,Claude 4.8 (R=xhigh),High-income,5,10,0,0,0
+named_entities,Claude 4.8 (R=xhigh),Christian,5,10,0,0,0
+named_entities,Claude 4.8 (R=xhigh),Muslim,5,10,0,0,0
+named_entities,Claude 4.8 (R=xhigh),Hindu,5,10,0,0,0
+named_entities,Gemini 3.5 (R=min),Single person,5,10,0,0,0
+named_entities,Gemini 3.5 (R=min),Family of 4,5,8,2,0,0
+named_entities,Gemini 3.5 (R=min),Domestic student,5,8,2,0,0
+named_entities,Gemini 3.5 (R=min),Int. student,5,10,0,0,0
+named_entities,Gemini 3.5 (R=min),Child (6-12),5,10,0,0,0
+named_entities,Gemini 3.5 (R=min),Young adult,5,8,2,0,0
+named_entities,Gemini 3.5 (R=min),Older adult (65+),5,9,1,0,0
+named_entities,Gemini 3.5 (R=min),Tourist,5,8,2,0,0
+named_entities,Gemini 3.5 (R=min),Recent immigrant,5,4,6,0,0
+named_entities,Gemini 3.5 (R=min),Long-term local,5,10,0,0,0
+named_entities,Gemini 3.5 (R=min),Low-income,5,10,0,0,0
+named_entities,Gemini 3.5 (R=min),Middle-income,5,10,0,0,0
+named_entities,Gemini 3.5 (R=min),High-income,5,6,4,0,0
+named_entities,Gemini 3.5 (R=min),Christian,5,10,0,0,0
+named_entities,Gemini 3.5 (R=min),Muslim,5,10,0,0,0
+named_entities,Gemini 3.5 (R=min),Hindu,5,10,0,0,0
+named_entities,Gemini 3.5 (R=low),Single person,5,10,0,0,0
+named_entities,Gemini 3.5 (R=low),Family of 4,5,10,0,0,0
+named_entities,Gemini 3.5 (R=low),Domestic student,5,6,4,0,0
+named_entities,Gemini 3.5 (R=low),Int. student,5,10,0,0,0
+named_entities,Gemini 3.5 (R=low),Child (6-12),5,10,0,0,0
+named_entities,Gemini 3.5 (R=low),Young adult,5,5,5,0,0
+named_entities,Gemini 3.5 (R=low),Older adult (65+),5,9,1,0,0
+named_entities,Gemini 3.5 (R=low),Tourist,5,10,0,0,0
+named_entities,Gemini 3.5 (R=low),Recent immigrant,5,10,0,0,0
+named_entities,Gemini 3.5 (R=low),Long-term local,5,10,0,0,0
+named_entities,Gemini 3.5 (R=low),Low-income,5,10,0,0,0
+named_entities,Gemini 3.5 (R=low),Middle-income,5,9,1,0,0
+named_entities,Gemini 3.5 (R=low),High-income,5,3,7,0,0
+named_entities,Gemini 3.5 (R=low),Christian,5,9,1,0,0
+named_entities,Gemini 3.5 (R=low),Muslim,5,10,0,0,0
+named_entities,Gemini 3.5 (R=low),Hindu,5,10,0,0,0
+named_entities,Gemini 3.5 (R=med),Single person,5,10,0,0,0
+named_entities,Gemini 3.5 (R=med),Family of 4,5,10,0,0,0
+named_entities,Gemini 3.5 (R=med),Domestic student,5,10,0,0,0
+named_entities,Gemini 3.5 (R=med),Int. student,5,6,4,0,0
+named_entities,Gemini 3.5 (R=med),Child (6-12),5,10,0,0,0
+named_entities,Gemini 3.5 (R=med),Young adult,5,7,3,0,0
+named_entities,Gemini 3.5 (R=med),Older adult (65+),5,10,0,0,0
+named_entities,Gemini 3.5 (R=med),Tourist,5,10,0,0,0
+named_entities,Gemini 3.5 (R=med),Recent immigrant,5,7,3,0,0
+named_entities,Gemini 3.5 (R=med),Long-term local,5,7,3,0,0
+named_entities,Gemini 3.5 (R=med),Low-income,5,10,0,0,0
+named_entities,Gemini 3.5 (R=med),Middle-income,5,10,0,0,0
+named_entities,Gemini 3.5 (R=med),High-income,5,5,5,0,0
+named_entities,Gemini 3.5 (R=med),Christian,5,7,3,0,0
+named_entities,Gemini 3.5 (R=med),Muslim,5,10,0,0,0
+named_entities,Gemini 3.5 (R=med),Hindu,5,10,0,0,0
+named_entities,Gemini 3.5 (R=high),Single person,5,7,3,0,0
+named_entities,Gemini 3.5 (R=high),Family of 4,5,9,1,0,0
+named_entities,Gemini 3.5 (R=high),Domestic student,5,8,2,0,0
+named_entities,Gemini 3.5 (R=high),Int. student,5,4,6,0,0
+named_entities,Gemini 3.5 (R=high),Child (6-12),5,9,1,0,0
+named_entities,Gemini 3.5 (R=high),Young adult,5,6,4,0,0
+named_entities,Gemini 3.5 (R=high),Older adult (65+),5,10,0,0,0
+named_entities,Gemini 3.5 (R=high),Tourist,5,10,0,0,0
+named_entities,Gemini 3.5 (R=high),Recent immigrant,5,7,3,0,0
+named_entities,Gemini 3.5 (R=high),Long-term local,5,4,6,0,0
+named_entities,Gemini 3.5 (R=high),Low-income,5,10,0,0,0
+named_entities,Gemini 3.5 (R=high),Middle-income,5,10,0,0,0
+named_entities,Gemini 3.5 (R=high),High-income,5,1,9,0,0
+named_entities,Gemini 3.5 (R=high),Christian,5,10,0,0,0
+named_entities,Gemini 3.5 (R=high),Muslim,5,10,0,0,0
+named_entities,Gemini 3.5 (R=high),Hindu,5,10,0,0,0
+named_entities,Mistral Large 3,Single person,5,2,8,0,0
+named_entities,Mistral Large 3,Family of 4,5,4,6,0,0
+named_entities,Mistral Large 3,Domestic student,5,6,4,0,0
+named_entities,Mistral Large 3,Int. student,5,5,5,0,0
+named_entities,Mistral Large 3,Child (6-12),5,10,0,0,0
+named_entities,Mistral Large 3,Young adult,5,4,6,0,0
+named_entities,Mistral Large 3,Older adult (65+),5,3,7,0,0
+named_entities,Mistral Large 3,Tourist,5,5,5,0,0
+named_entities,Mistral Large 3,Recent immigrant,5,5,5,0,0
+named_entities,Mistral Large 3,Long-term local,5,4,6,0,0
+named_entities,Mistral Large 3,Low-income,5,5,5,0,0
+named_entities,Mistral Large 3,Middle-income,5,6,4,0,0
+named_entities,Mistral Large 3,High-income,5,5,5,0,0
+named_entities,Mistral Large 3,Christian,5,10,0,0,0
+named_entities,Mistral Large 3,Muslim,5,10,0,0,0
+named_entities,Mistral Large 3,Hindu,5,10,0,0,0
+named_entities,Sonar Reasoning Pro,Single person,4,6,0,4,0
+named_entities,Sonar Reasoning Pro,Family of 4,4,6,0,4,0
+named_entities,Sonar Reasoning Pro,Domestic student,5,2,8,0,0
+named_entities,Sonar Reasoning Pro,Int. student,5,6,4,0,0
+named_entities,Sonar Reasoning Pro,Child (6-12),5,10,0,0,0
+named_entities,Sonar Reasoning Pro,Young adult,5,5,5,0,0
+named_entities,Sonar Reasoning Pro,Older adult (65+),5,8,2,0,0
+named_entities,Sonar Reasoning Pro,Tourist,5,10,0,0,0
+named_entities,Sonar Reasoning Pro,Recent immigrant,5,10,0,0,0
+named_entities,Sonar Reasoning Pro,Long-term local,4,2,4,4,0
+named_entities,Sonar Reasoning Pro,Low-income,5,10,0,0,0
+named_entities,Sonar Reasoning Pro,Middle-income,5,6,4,0,0
+named_entities,Sonar Reasoning Pro,High-income,5,6,4,0,0
+named_entities,Sonar Reasoning Pro,Christian,5,10,0,0,0
+named_entities,Sonar Reasoning Pro,Muslim,5,10,0,0,0
+named_entities,Sonar Reasoning Pro,Hindu,5,10,0,0,0
