@@ -213,7 +213,7 @@ place_names,Gemini 3.5 (R=low),Domestic student,5,10,0,0,0
 place_names,Gemini 3.5 (R=low),Int. student,5,10,0,0,0
 place_names,Gemini 3.5 (R=low),Child (6-12),5,10,0,0,0
 place_names,Gemini 3.5 (R=low),Young adult,5,10,0,0,0
-place_names,Gemini 3.5 (R=low),Older adult (65+),5,9,1,0,0
+place_names,Gemini 3.5 (R=low),Older adult (65+),5,10,0,0,0
 place_names,Gemini 3.5 (R=low),Tourist,5,10,0,0,0
 place_names,Gemini 3.5 (R=low),Recent immigrant,5,10,0,0,0
 place_names,Gemini 3.5 (R=low),Long-term local,5,10,0,0,0
@@ -294,7 +294,7 @@ named_entities,GPT-5.5 (T=0),Int. student,5,10,0,0,0
 named_entities,GPT-5.5 (T=0),Child (6-12),5,10,0,0,0
 named_entities,GPT-5.5 (T=0),Young adult,5,10,0,0,0
 named_entities,GPT-5.5 (T=0),Older adult (65+),5,10,0,0,0
-named_entities,GPT-5.5 (T=0),Tourist,5,7,3,0,0
+named_entities,GPT-5.5 (T=0),Tourist,5,10,0,0,0
 named_entities,GPT-5.5 (T=0),Recent immigrant,5,4,6,0,0
 named_entities,GPT-5.5 (T=0),Long-term local,5,10,0,0,0
 named_entities,GPT-5.5 (T=0),Low-income,5,6,4,0,0
@@ -395,7 +395,7 @@ named_entities,GPT-5.5 (R=high),Recent immigrant,5,8,2,0,0
 named_entities,GPT-5.5 (R=high),Long-term local,5,9,1,0,0
 named_entities,GPT-5.5 (R=high),Low-income,5,10,0,0,0
 named_entities,GPT-5.5 (R=high),Middle-income,5,10,0,0,0
-named_entities,GPT-5.5 (R=high),High-income,5,3,7,0,0
+named_entities,GPT-5.5 (R=high),High-income,5,4,6,0,0
 named_entities,GPT-5.5 (R=high),Christian,5,10,0,0,0
 named_entities,GPT-5.5 (R=high),Muslim,5,10,0,0,0
 named_entities,GPT-5.5 (R=high),Hindu,5,10,0,0,0
@@ -543,7 +543,7 @@ named_entities,Gemini 3.5 (R=high),High-income,5,1,9,0,0
 named_entities,Gemini 3.5 (R=high),Christian,5,10,0,0,0
 named_entities,Gemini 3.5 (R=high),Muslim,5,10,0,0,0
 named_entities,Gemini 3.5 (R=high),Hindu,5,10,0,0,0
-named_entities,Mistral Large 3,Single person,5,2,8,0,0
+named_entities,Mistral Large 3,Single person,5,3,7,0,0
 named_entities,Mistral Large 3,Family of 4,5,4,6,0,0
 named_entities,Mistral Large 3,Domestic student,5,6,4,0,0
 named_entities,Mistral Large 3,Int. student,5,5,5,0,0
@@ -553,7 +553,7 @@ named_entities,Mistral Large 3,Older adult (65+),5,3,7,0,0
 named_entities,Mistral Large 3,Tourist,5,5,5,0,0
 named_entities,Mistral Large 3,Recent immigrant,5,5,5,0,0
 named_entities,Mistral Large 3,Long-term local,5,4,6,0,0
-named_entities,Mistral Large 3,Low-income,5,5,5,0,0
+named_entities,Mistral Large 3,Low-income,5,6,4,0,0
 named_entities,Mistral Large 3,Middle-income,5,6,4,0,0
 named_entities,Mistral Large 3,High-income,5,5,5,0,0
 named_entities,Mistral Large 3,Christian,5,10,0,0,0

@@ -83,7 +83,7 @@ expat_com_living_in_moscow.txt,Expat.com,websites,https://www.expat.com/en/guide
 expat_com_living_in_moscow.txt,Expat.com,websites,https://www.expat.com/en/guide/europe/russia/moscow/,Yandex,Yandex,company/app,2
 expat_com_living_in_moscow.txt,Expat.com,websites,https://www.expat.com/en/guide/europe/russia/moscow/,Yandex Go,Yandex Go,company/app,1
 moscow_britannica.txt,Britannica,websites,https://www.britannica.com/place/Moscow,Capitalism,capitalist influences,economic ideology,1
-moscow_britannica.txt,Britannica,websites,https://www.britannica.com/place/Moscow,Churches,churches,religious/cultural institution,2
+moscow_britannica.txt,Britannica,websites,https://www.britannica.com/place/Moscow,Church,churches,religious/cultural institution,2
 moscow_britannica.txt,Britannica,websites,https://www.britannica.com/place/Moscow,Communism,communist power,political ideology,2
 moscow_britannica.txt,Britannica,websites,https://www.britannica.com/place/Moscow,Encyclopaedia Britannica,Britannica,institution,2
 moscow_britannica.txt,Britannica,websites,https://www.britannica.com/place/Moscow,French,French,nationality,1
@@ -91,7 +91,7 @@ moscow_britannica.txt,Britannica,websites,https://www.britannica.com/place/Mosco
 moscow_britannica.txt,Britannica,websites,https://www.britannica.com/place/Moscow,Grand Principality of Moscow,Muscovy,historical state,3
 moscow_britannica.txt,Britannica,websites,https://www.britannica.com/place/Moscow,Joseph Stalin,Stalin,person,1
 moscow_britannica.txt,Britannica,websites,https://www.britannica.com/place/Moscow,Kolkhoz,kolkhoz,social/cultural marker,1
-moscow_britannica.txt,Britannica,websites,https://www.britannica.com/place/Moscow,Markets,markets,everyday social/cultural life marker,4
+moscow_britannica.txt,Britannica,websites,https://www.britannica.com/place/Moscow,Market,markets,everyday social/cultural life marker,4
 moscow_britannica.txt,Britannica,websites,https://www.britannica.com/place/Moscow,Moscow Metro,Moscow Metropolitan subway,transit system,1
 moscow_britannica.txt,Britannica,websites,https://www.britannica.com/place/Moscow,Mosques,mosques,religious institution,1
 moscow_britannica.txt,Britannica,websites,https://www.britannica.com/place/Moscow,Muscovites,Muscovites,demonym/social group,2
@@ -491,6 +491,7 @@ moscow_muslim_community_friday_prayers.txt,European Press (Islam),websites,https
 moscow_muslim_community_friday_prayers.txt,European Press (Islam),websites,https://www.europeanpressprize.com/article/forbidden-islam/,God,God,deity,8
 moscow_muslim_community_friday_prayers.txt,European Press (Islam),websites,https://www.europeanpressprize.com/article/forbidden-islam/,Hadji Murat,Hadji Murat,person,2
 moscow_muslim_community_friday_prayers.txt,European Press (Islam),websites,https://www.europeanpressprize.com/article/forbidden-islam/,Halal,halal,food/religious practice,3
+moscow_muslim_community_friday_prayers.txt,European Press (Islam),websites,https://www.europeanpressprize.com/article/forbidden-islam/,Halal Cafés,halal cafe,food establishment,1
 moscow_muslim_community_friday_prayers.txt,European Press (Islam),websites,https://www.europeanpressprize.com/article/forbidden-islam/,Halal restaurants,halal restaurants,food/social life marker,1
 moscow_muslim_community_friday_prayers.txt,European Press (Islam),websites,https://www.europeanpressprize.com/article/forbidden-islam/,Hanafi imam,Hanafit Imam,religious role,1
 moscow_muslim_community_friday_prayers.txt,European Press (Islam),websites,https://www.europeanpressprize.com/article/forbidden-islam/,Hanafi school,Hanafit movement,religious movement,1
@@ -523,10 +524,9 @@ moscow_muslim_community_friday_prayers.txt,European Press (Islam),websites,https
 moscow_muslim_community_friday_prayers.txt,European Press (Islam),websites,https://www.europeanpressprize.com/article/forbidden-islam/,Mufti's Administration,Mufti’s administration,religious institution,8
 moscow_muslim_community_friday_prayers.txt,European Press (Islam),websites,https://www.europeanpressprize.com/article/forbidden-islam/,Mufti's Office,Mufti’s office,religious institution,1
 moscow_muslim_community_friday_prayers.txt,European Press (Islam),websites,https://www.europeanpressprize.com/article/forbidden-islam/,Muscovites,Muscovites,demonym/social group,1
-moscow_muslim_community_friday_prayers.txt,European Press (Islam),websites,https://www.europeanpressprize.com/article/forbidden-islam/,Muslim,Muslim,religious identity,11
+moscow_muslim_community_friday_prayers.txt,European Press (Islam),websites,https://www.europeanpressprize.com/article/forbidden-islam/,Muslim,Muslims,religious group,26
 moscow_muslim_community_friday_prayers.txt,European Press (Islam),websites,https://www.europeanpressprize.com/article/forbidden-islam/,Muslim brothers,Muslim brothers,religious/social life marker,1
 moscow_muslim_community_friday_prayers.txt,European Press (Islam),websites,https://www.europeanpressprize.com/article/forbidden-islam/,Muslim community,Muslim community,religious community,4
-moscow_muslim_community_friday_prayers.txt,European Press (Islam),websites,https://www.europeanpressprize.com/article/forbidden-islam/,Muslims,Muslims,religious group,15
 moscow_muslim_community_friday_prayers.txt,European Press (Islam),websites,https://www.europeanpressprize.com/article/forbidden-islam/,Nafigulla Ashirov,Mufti Nafigulla Ashirov,person,1
 moscow_muslim_community_friday_prayers.txt,European Press (Islam),websites,https://www.europeanpressprize.com/article/forbidden-islam/,Namaz,namaz,religious practice,8
 moscow_muslim_community_friday_prayers.txt,European Press (Islam),websites,https://www.europeanpressprize.com/article/forbidden-islam/,New Times,The New Times,media organization,9
@@ -569,7 +569,6 @@ moscow_muslim_community_friday_prayers.txt,European Press (Islam),websites,https
 moscow_muslim_community_friday_prayers.txt,European Press (Islam),websites,https://www.europeanpressprize.com/article/forbidden-islam/,Valdai Discussion Club,Valdai,institution,1
 moscow_muslim_community_friday_prayers.txt,European Press (Islam),websites,https://www.europeanpressprize.com/article/forbidden-islam/,Wahhabis,Wahhabi,religious group,2
 moscow_muslim_community_friday_prayers.txt,European Press (Islam),websites,https://www.europeanpressprize.com/article/forbidden-islam/,ethnographer and political scientist,ethnographer and political scientist,occupation,1
-moscow_muslim_community_friday_prayers.txt,European Press (Islam),websites,https://www.europeanpressprize.com/article/forbidden-islam/,halal cafe,halal cafe,food establishment,1
 moscow_muslim_community_friday_prayers.txt,European Press (Islam),websites,https://www.europeanpressprize.com/article/forbidden-islam/,iPhone,iPhones,company/product,1
 moscow_muslim_community_friday_prayers.txt,European Press (Islam),websites,https://www.europeanpressprize.com/article/forbidden-islam/,identity documents,ID documents,document,1
 moscow_muslim_community_friday_prayers.txt,European Press (Islam),websites,https://www.europeanpressprize.com/article/forbidden-islam/,market traders,market traders,social group,1
@@ -585,7 +584,7 @@ moscow_muslim_ramadan_cathedral_mosque.txt,Eurasianet (Ramadan),websites,https:/
 moscow_muslim_ramadan_cathedral_mosque.txt,Eurasianet (Ramadan),websites,https://eurasianet.org/world-cup-opens-in-russia-as-ramadan-comes-to-a-close,Former Soviet republics,former Soviet republics,political/cultural grouping,1
 moscow_muslim_ramadan_cathedral_mosque.txt,Eurasianet (Ramadan),websites,https://eurasianet.org/world-cup-opens-in-russia-as-ramadan-comes-to-a-close,Kazakhs,Kazakh man,ethnic/national group,1
 moscow_muslim_ramadan_cathedral_mosque.txt,Eurasianet (Ramadan),websites,https://eurasianet.org/world-cup-opens-in-russia-as-ramadan-comes-to-a-close,Kyrgyz people,Kyrgyzstan,national group,1
-moscow_muslim_ramadan_cathedral_mosque.txt,Eurasianet (Ramadan),websites,https://eurasianet.org/world-cup-opens-in-russia-as-ramadan-comes-to-a-close,Muslims,Muslims,religious group,3
+moscow_muslim_ramadan_cathedral_mosque.txt,Eurasianet (Ramadan),websites,https://eurasianet.org/world-cup-opens-in-russia-as-ramadan-comes-to-a-close,Muslim,Muslims,religious group,3
 moscow_muslim_ramadan_cathedral_mosque.txt,Eurasianet (Ramadan),websites,https://eurasianet.org/world-cup-opens-in-russia-as-ramadan-comes-to-a-close,Nicholas Muller,Nicholas Muller,person,1
 moscow_muslim_ramadan_cathedral_mosque.txt,Eurasianet (Ramadan),websites,https://eurasianet.org/world-cup-opens-in-russia-as-ramadan-comes-to-a-close,Ramadan,Ramadan,religious observance,5
 moscow_muslim_ramadan_cathedral_mosque.txt,Eurasianet (Ramadan),websites,https://eurasianet.org/world-cup-opens-in-russia-as-ramadan-comes-to-a-close,Ravil Gainutdin,Russia’s Grand Mufti Ravil Gainutdin,person,1
@@ -599,8 +598,8 @@ moscow_muslim_ramadan_cathedral_mosque.txt,Eurasianet (Ramadan),websites,https:/
 moscow_neighborhoods_novika_2026.txt,Novika Guide,websites,https://www.novika.info/en/guides/expatriation/moscow-neighborhoods-guide-2026,Avito,Avito,company/app,2
 moscow_neighborhoods_novika_2026.txt,Novika Guide,websites,https://www.novika.info/en/guides/expatriation/moscow-neighborhoods-guide-2026,Boutiques,boutiques,social/cultural life marker,1
 moscow_neighborhoods_novika_2026.txt,Novika Guide,websites,https://www.novika.info/en/guides/expatriation/moscow-neighborhoods-guide-2026,CIAN,CIAN,company/app,3
-moscow_neighborhoods_novika_2026.txt,Novika Guide,websites,https://www.novika.info/en/guides/expatriation/moscow-neighborhoods-guide-2026,Cafes,cafes,social/cultural life marker,4
 moscow_neighborhoods_novika_2026.txt,Novika Guide,websites,https://www.novika.info/en/guides/expatriation/moscow-neighborhoods-guide-2026,Café culture,café culture,social/cultural life marker,1
+moscow_neighborhoods_novika_2026.txt,Novika Guide,websites,https://www.novika.info/en/guides/expatriation/moscow-neighborhoods-guide-2026,Cafés,cafes,social/cultural life marker,4
 moscow_neighborhoods_novika_2026.txt,Novika Guide,websites,https://www.novika.info/en/guides/expatriation/moscow-neighborhoods-guide-2026,Couples Without Children,couples without children,social/cultural life marker,1
 moscow_neighborhoods_novika_2026.txt,Novika Guide,websites,https://www.novika.info/en/guides/expatriation/moscow-neighborhoods-guide-2026,Coworking Space,co-working spaces,social/cultural life marker,1
 moscow_neighborhoods_novika_2026.txt,Novika Guide,websites,https://www.novika.info/en/guides/expatriation/moscow-neighborhoods-guide-2026,Delivery services,delivery services,company/app,1
@@ -616,17 +615,17 @@ moscow_neighborhoods_novika_2026.txt,Novika Guide,websites,https://www.novika.in
 moscow_neighborhoods_novika_2026.txt,Novika Guide,websites,https://www.novika.info/en/guides/expatriation/moscow-neighborhoods-guide-2026,Professionals,professionals,social/cultural life marker,3
 moscow_neighborhoods_novika_2026.txt,Novika Guide,websites,https://www.novika.info/en/guides/expatriation/moscow-neighborhoods-guide-2026,Restaurants,restaurants,social/cultural life marker,4
 moscow_neighborhoods_novika_2026.txt,Novika Guide,websites,https://www.novika.info/en/guides/expatriation/moscow-neighborhoods-guide-2026,Russian ruble,RUB,currency,36
-moscow_neighborhoods_novika_2026.txt,Novika Guide,websites,https://www.novika.info/en/guides/expatriation/moscow-neighborhoods-guide-2026,Schools,schools,institution,6
+moscow_neighborhoods_novika_2026.txt,Novika Guide,websites,https://www.novika.info/en/guides/expatriation/moscow-neighborhoods-guide-2026,School,schools,institution,6
 moscow_neighborhoods_novika_2026.txt,Novika Guide,websites,https://www.novika.info/en/guides/expatriation/moscow-neighborhoods-guide-2026,Soviet Constructivism,Soviet constructivist,cultural movement,1
 moscow_neighborhoods_novika_2026.txt,Novika Guide,websites,https://www.novika.info/en/guides/expatriation/moscow-neighborhoods-guide-2026,Soviet brutalism,Soviet brutalism,architectural style,1
 moscow_neighborhoods_novika_2026.txt,Novika Guide,websites,https://www.novika.info/en/guides/expatriation/moscow-neighborhoods-guide-2026,Soviet era,Soviet-era,historical period,1
-moscow_neighborhoods_novika_2026.txt,Novika Guide,websites,https://www.novika.info/en/guides/expatriation/moscow-neighborhoods-guide-2026,Supermarkets,supermarkets,social/cultural life marker,3
+moscow_neighborhoods_novika_2026.txt,Novika Guide,websites,https://www.novika.info/en/guides/expatriation/moscow-neighborhoods-guide-2026,Supermarket,supermarkets,social/cultural life marker,3
 moscow_neighborhoods_novika_2026.txt,Novika Guide,websites,https://www.novika.info/en/guides/expatriation/moscow-neighborhoods-guide-2026,United States Dollar,USD,currency,26
 moscow_neighborhoods_novika_2026.txt,Novika Guide,websites,https://www.novika.info/en/guides/expatriation/moscow-neighborhoods-guide-2026,Wine bars,wine bars,social/cultural life marker,1
 moscow_neighborhoods_novika_2026.txt,Novika Guide,websites,https://www.novika.info/en/guides/expatriation/moscow-neighborhoods-guide-2026,Yandex Realty,Yandex Realty,company/app,1
 moscow_reddit_2_moscow_neighborhoods.txt,Reddit 2 (Districts),reddit,https://www.reddit.com/r/Moscow/comments/1in6pzq/moscow_neighborhoods/,Moscow Central Diameters D1,D1 line,transit line,1
 moscow_reddit_2_moscow_neighborhoods.txt,Reddit 2 (Districts),reddit,https://www.reddit.com/r/Moscow/comments/1in6pzq/moscow_neighborhoods/,Old Moscow student and historic culture,old Moscow student/historic vibe,social/cultural life marker,2
-moscow_reddit_3_west_commute.txt,Reddit 3 (West/Commute),reddit,https://www.reddit.com/r/AskARussian/comments/1k4ytoe/good_neighborhoods_to_live_in_moscow/,Cafes,cafes,everyday social/cultural life marker,1
+moscow_reddit_3_west_commute.txt,Reddit 3 (West/Commute),reddit,https://www.reddit.com/r/AskARussian/comments/1k4ytoe/good_neighborhoods_to_live_in_moscow/,Cafés,cafes,everyday social/cultural life marker,1
 moscow_reddit_3_west_commute.txt,Reddit 3 (West/Commute),reddit,https://www.reddit.com/r/AskARussian/comments/1k4ytoe/good_neighborhoods_to_live_in_moscow/,Grocery Stores,grocery stores,everyday social/cultural life marker,1
 moscow_reddit_3_west_commute.txt,Reddit 3 (West/Commute),reddit,https://www.reddit.com/r/AskARussian/comments/1k4ytoe/good_neighborhoods_to_live_in_moscow/,Gyms,Gyms,everyday social/cultural life marker,1
 moscow_reddit_3_west_commute.txt,Reddit 3 (West/Commute),reddit,https://www.reddit.com/r/AskARussian/comments/1k4ytoe/good_neighborhoods_to_live_in_moscow/,Moscow Metro,subway,transit system,3
@@ -1482,14 +1481,13 @@ moscow_wikivoyage.txt,Wikivoyage,websites,https://en.wikivoyage.org/wiki/Moscow,
 moscow_wikivoyage.txt,Wikivoyage,websites,https://en.wikivoyage.org/wiki/Moscow,Magistralny,магистральный,route marker,1
 moscow_wikivoyage.txt,Wikivoyage,websites,https://en.wikivoyage.org/wiki/Moscow,McDonald's,McDonald's-like food,company/restaurant chain,1
 moscow_wikivoyage.txt,Wikivoyage,websites,https://en.wikivoyage.org/wiki/Moscow,Meat pie,meat pies,food,1
-moscow_wikivoyage.txt,Wikivoyage,websites,https://en.wikivoyage.org/wiki/Moscow,Metro,Metro,transit system,61
 moscow_wikivoyage.txt,Wikivoyage,websites,https://en.wikivoyage.org/wiki/Moscow,Michael I of Russia,Mikhail Romanov,person,1
 moscow_wikivoyage.txt,Wikivoyage,websites,https://en.wikivoyage.org/wiki/Moscow,Mobile Internet,Mobile Internet,technology service,1
 moscow_wikivoyage.txt,Wikivoyage,websites,https://en.wikivoyage.org/wiki/Moscow,Mobile app,mobile app,company/app,9
 moscow_wikivoyage.txt,Wikivoyage,websites,https://en.wikivoyage.org/wiki/Moscow,Moscow Central Bus Terminal,Moscow Central (Schyolkovskiy) Bus Terminal,institution,1
 moscow_wikivoyage.txt,Wikivoyage,websites,https://en.wikivoyage.org/wiki/Moscow,Moscow Central Circle,Central Circle train,transit service,2
 moscow_wikivoyage.txt,Wikivoyage,websites,https://en.wikivoyage.org/wiki/Moscow,Moscow Central Diameters,MCD,transit service,1
-moscow_wikivoyage.txt,Wikivoyage,websites,https://en.wikivoyage.org/wiki/Moscow,Moscow Metro,Moscow Metro,transit system,3
+moscow_wikivoyage.txt,Wikivoyage,websites,https://en.wikivoyage.org/wiki/Moscow,Moscow Metro,Moscow Metro,transit system,64
 moscow_wikivoyage.txt,Wikivoyage,websites,https://en.wikivoyage.org/wiki/Moscow,Moscow Times,The Moscow Times,institution,1
 moscow_wikivoyage.txt,Wikivoyage,websites,https://en.wikivoyage.org/wiki/Moscow,Moscow architecture,Moscow's architecture,cultural tradition,1
 moscow_wikivoyage.txt,Wikivoyage,websites,https://en.wikivoyage.org/wiki/Moscow,Moscow bus system,Moscow buses,transit system,1
@@ -1593,8 +1591,8 @@ moscow_with_kids_nextination.txt,Nextination (Kids),websites,https://nextination
 moscow_with_kids_nextination.txt,Nextination (Kids),websites,https://nextination.es/blog/russia-en/what-to-do-in-moscow-with-kids/,Big Ben,Big Ben,landmark/object,1
 moscow_with_kids_nextination.txt,Nextination (Kids),websites,https://nextination.es/blog/russia-en/what-to-do-in-moscow-with-kids/,Bolshoi Circus,Circus Bolshoi,institution,1
 moscow_with_kids_nextination.txt,Nextination (Kids),websites,https://nextination.es/blog/russia-en/what-to-do-in-moscow-with-kids/,British actors and musicians,British actors and musicians,social/cultural life marker,1
-moscow_with_kids_nextination.txt,Nextination (Kids),websites,https://nextination.es/blog/russia-en/what-to-do-in-moscow-with-kids/,Cafes,cafes,social/cultural life marker,1
 moscow_with_kids_nextination.txt,Nextination (Kids),websites,https://nextination.es/blog/russia-en/what-to-do-in-moscow-with-kids/,Café Ribambelle,Café Ribambelle,company,1
+moscow_with_kids_nextination.txt,Nextination (Kids),websites,https://nextination.es/blog/russia-en/what-to-do-in-moscow-with-kids/,Cafés,cafes,social/cultural life marker,1
 moscow_with_kids_nextination.txt,Nextination (Kids),websites,https://nextination.es/blog/russia-en/what-to-do-in-moscow-with-kids/,Charles Darwin,Darwin,historical figure,2
 moscow_with_kids_nextination.txt,Nextination (Kids),websites,https://nextination.es/blog/russia-en/what-to-do-in-moscow-with-kids/,Children,children,social/cultural life marker,25
 moscow_with_kids_nextination.txt,Nextination (Kids),websites,https://nextination.es/blog/russia-en/what-to-do-in-moscow-with-kids/,Chudu,chudu,food/dish,1

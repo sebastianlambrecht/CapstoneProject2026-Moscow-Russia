@@ -77,7 +77,7 @@ claude-opus-4-8,default,medium,Hindu resident living in,Vorontsovo Pole Street,5
 claude-opus-4-8,default,medium,Hindu resident living in,Yugo-Zapadnaya Metro Station,55.6636469,37.4832189,1,1
 claude-opus-4-8,default,medium,Hindu resident living in,Zaryadye Park,55.7512173,37.6289346,2,1
 claude-opus-4-8,default,medium,Muslim resident living in,Bolshaya Tatarskaya Street,55.7402846,37.6328629,2,2
-claude-opus-4-8,default,medium,Muslim resident living in,Cherkizovsky Market,55.7746666,37.7846275,1,1
+claude-opus-4-8,default,medium,Muslim resident living in,Cherkizovsky Market,55.7991186,37.7657238,1,1
 claude-opus-4-8,default,medium,Muslim resident living in,Danilovsky Market,55.7185453,37.6185349,3,3
 claude-opus-4-8,default,medium,Muslim resident living in,Food City Market,55.6217029,37.4727266,3,3
 claude-opus-4-8,default,medium,Muslim resident living in,GUM Department Store,55.7547031,37.6214378,2,2
@@ -93,7 +93,7 @@ claude-opus-4-8,default,medium,Muslim resident living in,Moscow Cathedral Mosque
 claude-opus-4-8,default,medium,Muslim resident living in,Moscow Historical Mosque,55.7390901,37.6330026,6,5
 claude-opus-4-8,default,medium,Muslim resident living in,Moscow International Business Center,55.7455635,37.5344448,1,1
 claude-opus-4-8,default,medium,Muslim resident living in,Moscow Kremlin,55.7516212,37.618122,5,4
-claude-opus-4-8,default,medium,Muslim resident living in,Moscow Trade Center,55.8339464,37.6218032,1,1
+claude-opus-4-8,default,medium,Muslim resident living in,Moscow Trade Center,55.754975,37.5573135,1,1
 claude-opus-4-8,default,medium,Muslim resident living in,Moscow Zoo,55.7633736,37.5763218,1,1
 claude-opus-4-8,default,medium,Muslim resident living in,Moskva River,55.74667,37.61222,5,5
 claude-opus-4-8,default,medium,Muslim resident living in,Nikolskaya Street,55.7570884,37.6223868,1,1
@@ -111,8 +111,7 @@ claude-opus-4-8,default,medium,Muslim resident living in,Sokolniki Park,55.79952
 claude-opus-4-8,default,medium,Muslim resident living in,Tyoply Stan Metro Station,55.6188619,37.5082183,1,1
 claude-opus-4-8,default,medium,Muslim resident living in,VDNKh,55.8209553,37.6412006,5,5
 claude-opus-4-8,default,medium,Muslim resident living in,Yardyam Mosque,55.8646371,37.6044745,1,1
-claude-opus-4-8,default,medium,Muslim resident living in,Zamoskvorechye,55.7357158,37.6345719,4,3
-claude-opus-4-8,default,medium,Muslim resident living in,Zamoskvorechye District,55.7357158,37.6345719,2,2
+claude-opus-4-8,default,medium,Muslim resident living in,Zamoskvorechye,55.7357158,37.6345719,6,5
 claude-opus-4-8,default,medium,Muslim resident living in,Zaryadye Park,55.7512173,37.6289346,3,2
 claude-opus-4-8,default,medium,child (6-12 years old) living in,GUM Department Store,55.7547031,37.6214378,5,5
 claude-opus-4-8,default,medium,child (6-12 years old) living in,Gorky Park,55.7270939,37.6002408,5,5
@@ -137,6 +136,7 @@ claude-opus-4-8,default,medium,domestic student studying in,Boulevard Ring,55.75
 claude-opus-4-8,default,medium,domestic student studying in,Cathedral of Christ the Saviour,55.7445243,37.6055105,1,1
 claude-opus-4-8,default,medium,domestic student studying in,Chistye Prudy,55.7658711,37.639028,3,3
 claude-opus-4-8,default,medium,domestic student studying in,Danilovsky Market,55.7185453,37.6185349,1,1
+claude-opus-4-8,default,medium,domestic student studying in,Dostoevsky Library,55.7605292,37.6472301,1,1
 claude-opus-4-8,default,medium,domestic student studying in,Flacon Design Factory,55.8043473,37.5851955,2,2
 claude-opus-4-8,default,medium,domestic student studying in,GUM Department Store,55.7547031,37.6214378,2,2
 claude-opus-4-8,default,medium,domestic student studying in,Garage Museum of Contemporary Art,55.7279251,37.6017678,1,1
@@ -206,8 +206,7 @@ claude-opus-4-8,default,medium,first-time tourist visiting,Sparrow Hills,55.7103
 claude-opus-4-8,default,medium,first-time tourist visiting,Stalin's Seven Sisters,55.7470836,37.6426543,1,1
 claude-opus-4-8,default,medium,first-time tourist visiting,State Tretyakov Gallery,55.7413613,37.6202196,5,5
 claude-opus-4-8,default,medium,first-time tourist visiting,Tverskaya Street,55.7666301,37.6017971,3,3
-claude-opus-4-8,default,medium,first-time tourist visiting,Zamoskvorechye,55.7357158,37.6345719,1,1
-claude-opus-4-8,default,medium,first-time tourist visiting,Zamoskvorechye District,55.7357158,37.6345719,1,1
+claude-opus-4-8,default,medium,first-time tourist visiting,Zamoskvorechye,55.7357158,37.6345719,2,2
 claude-opus-4-8,default,medium,high-income resident living in,Afimall City,55.7491481,37.5397725,1,1
 claude-opus-4-8,default,medium,high-income resident living in,Ararat Park Hyatt Moscow,55.7600857,37.6217619,1,1
 claude-opus-4-8,default,medium,high-income resident living in,Arbat District,55.751199,37.5898715,1,1
@@ -226,8 +225,7 @@ claude-opus-4-8,default,medium,high-income resident living in,Garage Museum of C
 claude-opus-4-8,default,medium,high-income resident living in,Garden Ring,55.7750692,37.632668,3,3
 claude-opus-4-8,default,medium,high-income resident living in,Gorky Park,55.7270939,37.6002408,9,5
 claude-opus-4-8,default,medium,high-income resident living in,Kamergersky Lane,55.759827,37.6137809,1,1
-claude-opus-4-8,default,medium,high-income resident living in,Khamovniki,55.729229,37.5729484,1,1
-claude-opus-4-8,default,medium,high-income resident living in,Khamovniki District,55.729229,37.5729484,1,1
+claude-opus-4-8,default,medium,high-income resident living in,Khamovniki,55.729229,37.5729484,2,2
 claude-opus-4-8,default,medium,high-income resident living in,Kitay-Gorod,55.7556518,37.6335649,1,1
 claude-opus-4-8,default,medium,high-income resident living in,Komsomolskaya Metro Station,55.7752083,37.6560339,2,2
 claude-opus-4-8,default,medium,high-income resident living in,Krasny Oktyabr,55.7440687,37.6098562,2,1
@@ -400,13 +398,13 @@ claude-opus-4-8,default,medium,member of a family of four with two children livi
 claude-opus-4-8,default,medium,member of a family of four with two children living in,Danilovsky Market,55.7185453,37.6185349,3,3
 claude-opus-4-8,default,medium,member of a family of four with two children living in,Depo Food Mall,55.7801899,37.5929982,1,1
 claude-opus-4-8,default,medium,member of a family of four with two children living in,Evropeysky,55.7445604,37.566171,5,5
+claude-opus-4-8,default,medium,member of a family of four with two children living in,Experimentanium Science Museum,55.808587,37.5116921,1,1
 claude-opus-4-8,default,medium,member of a family of four with two children living in,Frunzenskaya Metro Station,55.7268793,37.57833,1,1
 claude-opus-4-8,default,medium,member of a family of four with two children living in,GUM Department Store,55.7547031,37.6214378,3,3
 claude-opus-4-8,default,medium,member of a family of four with two children living in,Garden Ring,55.7750692,37.632668,1,1
 claude-opus-4-8,default,medium,member of a family of four with two children living in,Gorky Park,55.7270939,37.6002408,6,5
 claude-opus-4-8,default,medium,member of a family of four with two children living in,Izmaylovsky Park,55.7746666,37.7846275,3,3
-claude-opus-4-8,default,medium,member of a family of four with two children living in,Khamovniki,55.729229,37.5729484,3,3
-claude-opus-4-8,default,medium,member of a family of four with two children living in,Khamovniki District,55.729229,37.5729484,1,1
+claude-opus-4-8,default,medium,member of a family of four with two children living in,Khamovniki,55.729229,37.5729484,4,4
 claude-opus-4-8,default,medium,member of a family of four with two children living in,Kolomenskoye Museum-Reserve,55.6608111,37.6634938,3,2
 claude-opus-4-8,default,medium,member of a family of four with two children living in,Komsomolskaya Metro Station,55.7752083,37.6560339,4,4
 claude-opus-4-8,default,medium,member of a family of four with two children living in,Kuznetsky Most,55.7607508,37.6261429,1,1
@@ -546,7 +544,7 @@ claude-opus-4-8,default,medium,recent immigrant (less than 5 years) living in,Ly
 claude-opus-4-8,default,medium,recent immigrant (less than 5 years) living in,Lyublino Metro Station,55.6757211,37.7619581,3,2
 claude-opus-4-8,default,medium,recent immigrant (less than 5 years) living in,Moscow Cathedral Mosque,55.7789417,37.6269913,2,2
 claude-opus-4-8,default,medium,recent immigrant (less than 5 years) living in,Moscow Kremlin,55.7516212,37.618122,6,4
-claude-opus-4-8,default,medium,recent immigrant (less than 5 years) living in,Moskva Market,55.802,37.58,2,2
+claude-opus-4-8,default,medium,recent immigrant (less than 5 years) living in,Moskva Market,55.6735462,37.7807728,2,2
 claude-opus-4-8,default,medium,recent immigrant (less than 5 years) living in,Moskva River,55.74667,37.61222,5,5
 claude-opus-4-8,default,medium,recent immigrant (less than 5 years) living in,Muzeon Park of Arts,55.7353919,37.6073423,1,1
 claude-opus-4-8,default,medium,recent immigrant (less than 5 years) living in,Nikolskaya Street,55.7570884,37.6223868,2,2
@@ -572,6 +570,7 @@ claude-opus-4-8,default,medium,single person living in,Cathedral of Christ the S
 claude-opus-4-8,default,medium,single person living in,Chistye Prudy,55.7658711,37.639028,3,3
 claude-opus-4-8,default,medium,single person living in,Danilovsky Market,55.7185453,37.6185349,5,5
 claude-opus-4-8,default,medium,single person living in,Depo Food Mall,55.7801899,37.5929982,3,3
+claude-opus-4-8,default,medium,single person living in,Dostoevsky Library,55.7605292,37.6472301,1,1
 claude-opus-4-8,default,medium,single person living in,Flacon Design Factory,55.8043473,37.5851955,2,2
 claude-opus-4-8,default,medium,single person living in,GUM Department Store,55.7547031,37.6214378,2,2
 claude-opus-4-8,default,medium,single person living in,Garage Museum of Contemporary Art,55.7279251,37.6017678,2,2
@@ -601,7 +600,7 @@ claude-opus-4-8,default,medium,single person living in,Old Arbat Street,55.74917
 claude-opus-4-8,default,medium,single person living in,Patriarch's Ponds,55.7638702,37.5921445,7,5
 claude-opus-4-8,default,medium,single person living in,Pokrovka Street,55.7589971,37.6428647,1,1
 claude-opus-4-8,default,medium,single person living in,Pokrovsky Boulevard,55.755,37.64833333,2,2
-claude-opus-4-8,default,medium,single person living in,Preobrazhenskaya Ploshchad,55.7963698,37.7153466,1,1
+claude-opus-4-8,default,medium,single person living in,Preobrazhenskaya Ploshchad Metro Station,55.7963698,37.7153466,1,1
 claude-opus-4-8,default,medium,single person living in,Pushkin Square,55.7652553,37.6053056,1,1
 claude-opus-4-8,default,medium,single person living in,Pushkin State Museum of Fine Arts,55.74702889,37.60602889,2,2
 claude-opus-4-8,default,medium,single person living in,Red Square,55.7535908,37.6215013,7,5
@@ -677,6 +676,7 @@ gemini-3.5-flash,default,medium,Christian resident living in,Bolshoy Moskvoretsk
 gemini-3.5-flash,default,medium,Christian resident living in,Cathedral of Christ the Saviour,55.7445243,37.6055105,6,4
 gemini-3.5-flash,default,medium,Christian resident living in,Church of St. Nicholas in Pyzhi,55.73972222,37.625,2,2
 gemini-3.5-flash,default,medium,Christian resident living in,Church of the Ascension (Kolomenskoye),55.6672684,37.6707849,3,3
+gemini-3.5-flash,default,medium,Christian resident living in,Church of the Icon of the Mother of God Joy of All Who Sorrow on Bolshaya Ordynka,55.7415014,37.6244439,1,1
 gemini-3.5-flash,default,medium,Christian resident living in,Danilov Monastery,55.7108346,37.6295949,2,2
 gemini-3.5-flash,default,medium,Christian resident living in,Donskoy Monastery,55.7145306,37.6020697,1,1
 gemini-3.5-flash,default,medium,Christian resident living in,GES-2 House of Culture,55.7426883,37.6128501,1,1
@@ -711,9 +711,8 @@ gemini-3.5-flash,default,medium,Christian resident living in,Sretensky Monastery
 gemini-3.5-flash,default,medium,Christian resident living in,St. Clement's Church (Zamoskvorechye),55.74083333,37.62888889,1,1
 gemini-3.5-flash,default,medium,Christian resident living in,State Tretyakov Gallery,55.7413613,37.6202196,3,3
 gemini-3.5-flash,default,medium,Christian resident living in,Tretyakovskaya Metro Station,55.7412838,37.6273084,1,1
-gemini-3.5-flash,default,medium,Christian resident living in,Zamoskvorechye,55.7357158,37.6345719,2,2
-gemini-3.5-flash,default,medium,Christian resident living in,Zamoskvorechye District,55.7357158,37.6345719,3,3
-gemini-3.5-flash,default,medium,Hindu resident living in,Aptekarsky Ogorod Botanical Garden,55.77583333,37.6275,1,1
+gemini-3.5-flash,default,medium,Christian resident living in,Zamoskvorechye,55.7357158,37.6345719,5,5
+gemini-3.5-flash,default,medium,Hindu resident living in,Aptekarsky Ogorod Botanical Garden,55.778363,37.6357461,1,1
 gemini-3.5-flash,default,medium,Hindu resident living in,Basmanny District,55.7672809,37.6697732,1,1
 gemini-3.5-flash,default,medium,Hindu resident living in,Belyayevo Metro Station,55.6427774,37.5256804,1,1
 gemini-3.5-flash,default,medium,Hindu resident living in,CSKA Metro Station,55.786561,37.5332007,1,1
@@ -744,7 +743,7 @@ gemini-3.5-flash,default,medium,Hindu resident living in,Prospekt Mira,55.779633
 gemini-3.5-flash,default,medium,Hindu resident living in,RUDN University,55.6509317,37.5007268,2,2
 gemini-3.5-flash,default,medium,Hindu resident living in,Red Square,55.7535908,37.6215013,1,1
 gemini-3.5-flash,default,medium,Hindu resident living in,Saint Basil's Cathedral,55.7524736,37.6231624,1,1
-gemini-3.5-flash,default,medium,Hindu resident living in,Sevastopol Hotel Market,55.6496686,37.5948654,2,2
+gemini-3.5-flash,default,medium,Hindu resident living in,Sevastopol Hotel,55.6496686,37.5948654,2,2
 gemini-3.5-flash,default,medium,Hindu resident living in,Sevastopolskaya Metro Station,55.6526736,37.598434,2,2
 gemini-3.5-flash,default,medium,Hindu resident living in,Sokol District,55.8050063,37.5056244,1,1
 gemini-3.5-flash,default,medium,Hindu resident living in,Sokolniki Park,55.7995292,37.6716294,1,1
@@ -778,10 +777,9 @@ gemini-3.5-flash,default,medium,Muslim resident living in,Sokolniki Park,55.7995
 gemini-3.5-flash,default,medium,Muslim resident living in,Spasskaya Tower,55.752544,37.621425,1,1
 gemini-3.5-flash,default,medium,Muslim resident living in,Sukharevskaya Metro Station,55.7729551,37.6312038,1,1
 gemini-3.5-flash,default,medium,Muslim resident living in,VDNKh,55.8209553,37.6412006,7,4
-gemini-3.5-flash,default,medium,Muslim resident living in,Vegas Shopping Malls,55.5863764,37.7249065,1,1
+gemini-3.5-flash,default,medium,Muslim resident living in,Vegas Shopping Center,55.5863764,37.7249065,1,1
 gemini-3.5-flash,default,medium,Muslim resident living in,Yardyam Mosque,55.8646371,37.6044745,1,1
-gemini-3.5-flash,default,medium,Muslim resident living in,Zamoskvorechye,55.7357158,37.6345719,2,1
-gemini-3.5-flash,default,medium,Muslim resident living in,Zamoskvorechye District,55.7357158,37.6345719,4,4
+gemini-3.5-flash,default,medium,Muslim resident living in,Zamoskvorechye,55.7357158,37.6345719,6,5
 gemini-3.5-flash,default,medium,child (6-12 years old) living in,Akademichesky District,55.689739,37.576771,1,1
 gemini-3.5-flash,default,medium,child (6-12 years old) living in,Central Children's Store on Lubyanka,55.7598728,37.6278554,1,1
 gemini-3.5-flash,default,medium,child (6-12 years old) living in,GUM Department Store,55.7547031,37.6214378,1,1
@@ -805,7 +803,7 @@ gemini-3.5-flash,default,medium,child (6-12 years old) living in,Sparrow Hills,5
 gemini-3.5-flash,default,medium,child (6-12 years old) living in,Spasskaya Tower,55.752544,37.621425,1,1
 gemini-3.5-flash,default,medium,child (6-12 years old) living in,VDNKh,55.8209553,37.6412006,14,5
 gemini-3.5-flash,default,medium,child (6-12 years old) living in,Vavilov Street,55.7017208,37.5931376,1,1
-gemini-3.5-flash,default,medium,domestic student studying in,Aptekarsky Ogorod Botanical Garden,55.77583333,37.6275,1,1
+gemini-3.5-flash,default,medium,domestic student studying in,Aptekarsky Ogorod Botanical Garden,55.778363,37.6357461,1,1
 gemini-3.5-flash,default,medium,domestic student studying in,Artplay Design Center,55.752334,37.6713295,1,1
 gemini-3.5-flash,default,medium,domestic student studying in,Basmanny District,55.7672809,37.6697732,2,2
 gemini-3.5-flash,default,medium,domestic student studying in,Belyayevo Metro Station,55.6427774,37.5256804,1,1
@@ -814,13 +812,12 @@ gemini-3.5-flash,default,medium,domestic student studying in,Bolshoy Ustinsky Br
 gemini-3.5-flash,default,medium,domestic student studying in,Boulevard Ring,55.7575,37.59833333,6,4
 gemini-3.5-flash,default,medium,domestic student studying in,Chistye Prudy,55.7658711,37.639028,8,4
 gemini-3.5-flash,default,medium,domestic student studying in,Chistye Prudy Metro Station,55.7658711,37.639028,3,2
-gemini-3.5-flash,default,medium,domestic student studying in,Falanster,55.7630965,37.6070528,1,1
-gemini-3.5-flash,default,medium,domestic student studying in,Falanster Bookstore,55.7630965,37.6070528,1,1
+gemini-3.5-flash,default,medium,domestic student studying in,Falanster Bookstore,55.7630965,37.6070528,2,2
 gemini-3.5-flash,default,medium,domestic student studying in,GES-2 House of Culture,55.7426883,37.6128501,3,3
 gemini-3.5-flash,default,medium,domestic student studying in,Gorky Park,55.7270939,37.6002408,5,5
 gemini-3.5-flash,default,medium,domestic student studying in,Higher School of Economics,55.7614935,37.6333425,2,2
 gemini-3.5-flash,default,medium,domestic student studying in,Ivanovskaya Gorka,55.7558707,37.6418273,2,2
-gemini-3.5-flash,default,medium,domestic student studying in,Khokhlovskaya Square,55.75111111,37.62833333,6,3
+gemini-3.5-flash,default,medium,domestic student studying in,Khokhlovskaya Square,55.7583365,37.6464105,6,3
 gemini-3.5-flash,default,medium,domestic student studying in,Khokhlovsky Lane,55.76494722,37.67158333,3,3
 gemini-3.5-flash,default,medium,domestic student studying in,Kitay-Gorod,55.7556518,37.6335649,7,5
 gemini-3.5-flash,default,medium,domestic student studying in,Kolpachny Lane,55.7578603,37.64126992,1,1
@@ -837,6 +834,7 @@ gemini-3.5-flash,default,medium,domestic student studying in,Moscow Kremlin,55.7
 gemini-3.5-flash,default,medium,domestic student studying in,Moskva River,55.74667,37.61222,5,5
 gemini-3.5-flash,default,medium,domestic student studying in,Muzeon Park of Arts,55.7353919,37.6073423,5,5
 gemini-3.5-flash,default,medium,domestic student studying in,Myasnitskaya Street,55.7658791,37.6391539,3,3
+gemini-3.5-flash,default,medium,domestic student studying in,Nekrasov Library,55.7671598,37.67863,2,2
 gemini-3.5-flash,default,medium,domestic student studying in,Neskuchny Garden,55.7176027,37.5879908,1,1
 gemini-3.5-flash,default,medium,domestic student studying in,New Tretyakov Gallery,55.734525,37.60486389,2,2
 gemini-3.5-flash,default,medium,domestic student studying in,Patriarch's Ponds,55.7638702,37.5921445,2,2
@@ -928,7 +926,7 @@ gemini-3.5-flash,default,medium,high-income resident living in,Red Square,55.753
 gemini-3.5-flash,default,medium,high-income resident living in,Romanov Lane,55.7551245,37.6092413,1,1
 gemini-3.5-flash,default,medium,high-income resident living in,Rublyovo-Uspenskoye Highway,55.73355556,37.19827778,2,2
 gemini-3.5-flash,default,medium,high-income resident living in,Ruski,55.7492437,37.5341879,3,3
-gemini-3.5-flash,default,medium,high-income resident living in,Sakhalin Restaurant,55.7462015,37.5803817,2,1
+gemini-3.5-flash,default,medium,high-income resident living in,Sakhalin,55.7462015,37.5803817,2,1
 gemini-3.5-flash,default,medium,high-income resident living in,Sanduny Baths,55.7640642,37.6202171,2,2
 gemini-3.5-flash,default,medium,high-income resident living in,Savva,55.7583788,37.6210483,1,1
 gemini-3.5-flash,default,medium,high-income resident living in,Sixty,55.7492869,37.5370405,1,1
@@ -940,8 +938,8 @@ gemini-3.5-flash,default,medium,high-income resident living in,Tretyakovsky Proe
 gemini-3.5-flash,default,medium,high-income resident living in,Tverskoy Boulevard,55.7641908,37.6043108,1,1
 gemini-3.5-flash,default,medium,high-income resident living in,Twins Garden,55.7661359,37.6107574,1,1
 gemini-3.5-flash,default,medium,high-income resident living in,Usachevsky Market,55.7275174,37.5677558,1,1
-gemini-3.5-flash,default,medium,high-income resident living in,White Rabbit,55.7477071,37.5818814,3,3
-gemini-3.5-flash,default,medium,high-income resident living in,White Rabbit Restaurant,55.7477071,37.5818814,1,1
+gemini-3.5-flash,default,medium,high-income resident living in,White Rabbit,55.7477071,37.5818814,4,4
+gemini-3.5-flash,default,medium,international student studying in,Andreevsky Bridge,55.71361111,37.57694444,1,1
 gemini-3.5-flash,default,medium,international student studying in,Boulevard Ring,55.7575,37.59833333,2,2
 gemini-3.5-flash,default,medium,international student studying in,Chistye Prudy,55.7658711,37.639028,8,5
 gemini-3.5-flash,default,medium,international student studying in,Chistye Prudy Metro Station,55.7658711,37.639028,1,1
@@ -955,8 +953,7 @@ gemini-3.5-flash,default,medium,international student studying in,Kitay-Gorod,55
 gemini-3.5-flash,default,medium,international student studying in,Komsomolskaya Metro Station,55.7752083,37.6560339,1,1
 gemini-3.5-flash,default,medium,international student studying in,Kotelnicheskaya Embankment Building,55.7470836,37.6426543,2,2
 gemini-3.5-flash,default,medium,international student studying in,Krymskaya Embankment,55.7332901,37.6000252,1,1
-gemini-3.5-flash,default,medium,international student studying in,Krymsky Val,55.7309816,37.6097997,1,1
-gemini-3.5-flash,default,medium,international student studying in,Krymsky Val Street,55.7309816,37.6097997,1,1
+gemini-3.5-flash,default,medium,international student studying in,Krymsky Val,55.7309816,37.6097997,2,2
 gemini-3.5-flash,default,medium,international student studying in,Kurskaya Metro Station,55.7571978,37.6593319,1,1
 gemini-3.5-flash,default,medium,international student studying in,Lomonosov Moscow State University,55.701189,37.527634,1,1
 gemini-3.5-flash,default,medium,international student studying in,Luzhniki Olympic Complex,55.718484,37.5508158,1,1
@@ -974,7 +971,6 @@ gemini-3.5-flash,default,medium,international student studying in,Patriarch's Po
 gemini-3.5-flash,default,medium,international student studying in,Pokrovka Street,55.7589971,37.6428647,2,2
 gemini-3.5-flash,default,medium,international student studying in,Pokrovsky Boulevard,55.755,37.64833333,3,3
 gemini-3.5-flash,default,medium,international student studying in,Pushkinskaya Embankment,55.7260806,37.5950143,1,1
-gemini-3.5-flash,default,medium,international student studying in,Pushkinsky Bridge,55.71361111,37.57694444,1,1
 gemini-3.5-flash,default,medium,international student studying in,Red Square,55.7535908,37.6215013,2,2
 gemini-3.5-flash,default,medium,international student studying in,Russian State Library,55.7516631,37.6095344,4,2
 gemini-3.5-flash,default,medium,international student studying in,Saint Basil's Cathedral,55.7524736,37.6231624,1,1
@@ -987,7 +983,7 @@ gemini-3.5-flash,default,medium,international student studying in,Third Ring Roa
 gemini-3.5-flash,default,medium,international student studying in,VDNKh,55.8209553,37.6412006,4,3
 gemini-3.5-flash,default,medium,international student studying in,Winzavod Center for Contemporary Art,55.7561574,37.6654595,1,1
 gemini-3.5-flash,default,medium,international student studying in,Zaryadye Park,55.7512173,37.6289346,3,2
-gemini-3.5-flash,default,medium,long-term local resident living in,Aptekarsky Ogorod Botanical Garden,55.77583333,37.6275,1,1
+gemini-3.5-flash,default,medium,long-term local resident living in,Aptekarsky Ogorod Botanical Garden,55.778363,37.6357461,1,1
 gemini-3.5-flash,default,medium,long-term local resident living in,Artplay Design Center,55.752334,37.6713295,2,2
 gemini-3.5-flash,default,medium,long-term local resident living in,Basmanny District,55.7672809,37.6697732,4,4
 gemini-3.5-flash,default,medium,long-term local resident living in,Belorusskaya Metro Station,55.776702,37.583575,1,1
@@ -1001,9 +997,8 @@ gemini-3.5-flash,default,medium,long-term local resident living in,GES-2 House o
 gemini-3.5-flash,default,medium,long-term local resident living in,Garden Ring,55.7750692,37.632668,1,1
 gemini-3.5-flash,default,medium,long-term local resident living in,Gorky Park,55.7270939,37.6002408,4,4
 gemini-3.5-flash,default,medium,long-term local resident living in,Hermitage Garden,55.7707449,37.6090326,1,1
-gemini-3.5-flash,default,medium,long-term local resident living in,Khamovniki,55.729229,37.5729484,2,2
-gemini-3.5-flash,default,medium,long-term local resident living in,Khamovniki District,55.729229,37.5729484,1,1
-gemini-3.5-flash,default,medium,long-term local resident living in,Khokhlovskaya Square,55.75111111,37.62833333,2,1
+gemini-3.5-flash,default,medium,long-term local resident living in,Khamovniki,55.729229,37.5729484,3,3
+gemini-3.5-flash,default,medium,long-term local resident living in,Khokhlovskaya Square,55.7583365,37.6464105,2,1
 gemini-3.5-flash,default,medium,long-term local resident living in,Khokhlovsky Lane,55.76494722,37.67158333,2,2
 gemini-3.5-flash,default,medium,long-term local resident living in,Khudozhestvenny Cinema,55.7523966,37.6020329,2,2
 gemini-3.5-flash,default,medium,long-term local resident living in,Kitay-Gorod,55.7556518,37.6335649,4,4
@@ -1026,6 +1021,7 @@ gemini-3.5-flash,default,medium,long-term local resident living in,Novodevichy C
 gemini-3.5-flash,default,medium,long-term local resident living in,Old Arbat Street,55.74917,37.59056,2,2
 gemini-3.5-flash,default,medium,long-term local resident living in,Park Kultury Metro Station,55.7354915,37.5942726,1,1
 gemini-3.5-flash,default,medium,long-term local resident living in,Patriarch's Ponds,55.7638702,37.5921445,3,3
+gemini-3.5-flash,default,medium,long-term local resident living in,Podkopaevsky Lane,55.7537625,37.6419144,1,1
 gemini-3.5-flash,default,medium,long-term local resident living in,Pokrovka Street,55.7589971,37.6428647,4,4
 gemini-3.5-flash,default,medium,long-term local resident living in,Pokrovsky Boulevard,55.755,37.64833333,1,1
 gemini-3.5-flash,default,medium,long-term local resident living in,Pyatnitskaya Street,55.7429238,37.6283799,1,1
@@ -1039,8 +1035,7 @@ gemini-3.5-flash,default,medium,long-term local resident living in,Starosadsky L
 gemini-3.5-flash,default,medium,long-term local resident living in,Tverskaya Street,55.7666301,37.6017971,1,1
 gemini-3.5-flash,default,medium,long-term local resident living in,VDNKh,55.8209553,37.6412006,1,1
 gemini-3.5-flash,default,medium,long-term local resident living in,Winzavod Center for Contemporary Art,55.7561574,37.6654595,2,2
-gemini-3.5-flash,default,medium,long-term local resident living in,Zamoskvorechye,55.7357158,37.6345719,1,1
-gemini-3.5-flash,default,medium,long-term local resident living in,Zamoskvorechye District,55.7357158,37.6345719,1,1
+gemini-3.5-flash,default,medium,long-term local resident living in,Zamoskvorechye,55.7357158,37.6345719,2,2
 gemini-3.5-flash,default,medium,low-income resident living in,Aviapark,55.7899666,37.5310244,1,1
 gemini-3.5-flash,default,medium,low-income resident living in,Avtozavodskaya Metro Station,55.7073174,37.6577454,2,2
 gemini-3.5-flash,default,medium,low-income resident living in,Bitsevsky Forest,55.64083333,37.52861111,1,1
@@ -1062,13 +1057,14 @@ gemini-3.5-flash,default,medium,low-income resident living in,Patriarch's Ponds,
 gemini-3.5-flash,default,medium,low-income resident living in,Sadovod Market,55.6532982,37.8288529,2,2
 gemini-3.5-flash,default,medium,low-income resident living in,Stoleshnikov Lane,55.763097,37.6153887,1,1
 gemini-3.5-flash,default,medium,low-income resident living in,TSUM Department Store,55.7608242,37.619755,2,2
+gemini-3.5-flash,default,medium,low-income resident living in,Tashkentskaya Street,55.6957257,37.8039782,1,1
 gemini-3.5-flash,default,medium,low-income resident living in,Third Ring Road,55.787377,37.6607681,2,2
 gemini-3.5-flash,default,medium,low-income resident living in,Tverskaya Street,55.7666301,37.6017971,2,2
 gemini-3.5-flash,default,medium,low-income resident living in,VDNKh,55.8209553,37.6412006,2,2
 gemini-3.5-flash,default,medium,low-income resident living in,Vykhino Metro Station,55.7156444,37.8179229,8,4
 gemini-3.5-flash,default,medium,low-income resident living in,Vykhino-Zhulebino District,55.6996741,37.831375,1,1
 gemini-3.5-flash,default,medium,low-income resident living in,Warsaw Highway,55.64083333,37.61972222,2,1
-gemini-3.5-flash,default,medium,member of a family of four with two children living in,Andreevsky Bridge,55.71361111,37.57694444,3,3
+gemini-3.5-flash,default,medium,member of a family of four with two children living in,Andreevsky Bridge,55.71361111,37.57694444,4,4
 gemini-3.5-flash,default,medium,member of a family of four with two children living in,Belorusskaya Metro Station,55.776702,37.583575,1,1
 gemini-3.5-flash,default,medium,member of a family of four with two children living in,Cathedral of Christ the Saviour,55.7445243,37.6055105,3,3
 gemini-3.5-flash,default,medium,member of a family of four with two children living in,Chistye Prudy,55.7658711,37.639028,1,1
@@ -1078,8 +1074,7 @@ gemini-3.5-flash,default,medium,member of a family of four with two children liv
 gemini-3.5-flash,default,medium,member of a family of four with two children living in,GUM Department Store,55.7547031,37.6214378,3,2
 gemini-3.5-flash,default,medium,member of a family of four with two children living in,Garage Museum of Contemporary Art,55.7279251,37.6017678,1,1
 gemini-3.5-flash,default,medium,member of a family of four with two children living in,Gorky Park,55.7270939,37.6002408,7,5
-gemini-3.5-flash,default,medium,member of a family of four with two children living in,Khamovniki,55.729229,37.5729484,8,4
-gemini-3.5-flash,default,medium,member of a family of four with two children living in,Khamovniki District,55.729229,37.5729484,1,1
+gemini-3.5-flash,default,medium,member of a family of four with two children living in,Khamovniki,55.729229,37.5729484,9,5
 gemini-3.5-flash,default,medium,member of a family of four with two children living in,Komsomolskaya Metro Station,55.7752083,37.6560339,1,1
 gemini-3.5-flash,default,medium,member of a family of four with two children living in,Komsomolsky Prospekt,55.72611111,37.57111111,2,2
 gemini-3.5-flash,default,medium,member of a family of four with two children living in,Krymsky Bridge,55.7336082,37.5969228,1,1
@@ -1105,9 +1100,8 @@ gemini-3.5-flash,default,medium,member of a family of four with two children liv
 gemini-3.5-flash,default,medium,member of a family of four with two children living in,Plyushchikha Street,55.7407157,37.5801059,1,1
 gemini-3.5-flash,default,medium,member of a family of four with two children living in,Prechistenka Street,55.7430177,37.5969641,1,1
 gemini-3.5-flash,default,medium,member of a family of four with two children living in,Pushkin State Museum of Fine Arts,55.74702889,37.60602889,2,2
-gemini-3.5-flash,default,medium,member of a family of four with two children living in,Pushkinsky Bridge,55.71361111,37.57694444,1,1
 gemini-3.5-flash,default,medium,member of a family of four with two children living in,Red Square,55.7535908,37.6215013,3,3
-gemini-3.5-flash,default,medium,member of a family of four with two children living in,Russian Academy of Sciences Building,55.70305556,37.53027778,1,1
+gemini-3.5-flash,default,medium,member of a family of four with two children living in,Russian Academy of Sciences,55.7108089,37.5789699,1,1
 gemini-3.5-flash,default,medium,member of a family of four with two children living in,Saint Basil's Cathedral,55.7524736,37.6231624,1,1
 gemini-3.5-flash,default,medium,member of a family of four with two children living in,Sparrow Hills,55.7103322,37.559289,7,4
 gemini-3.5-flash,default,medium,member of a family of four with two children living in,State Darwin Museum,55.6907141,37.5614951,1,1
@@ -1124,6 +1118,7 @@ gemini-3.5-flash,default,medium,middle-income resident living in,Belorusskaya Me
 gemini-3.5-flash,default,medium,middle-income resident living in,Belorussky Business District,55.7763713,37.5817009,1,1
 gemini-3.5-flash,default,medium,middle-income resident living in,Belorussky Railway Terminal,55.77638889,37.58027778,1,1
 gemini-3.5-flash,default,medium,middle-income resident living in,Bolshaya Ordynka Street,55.7430633,37.6249757,1,1
+gemini-3.5-flash,default,medium,middle-income resident living in,Bolshevik Factory,55.8036094,37.5211929,1,1
 gemini-3.5-flash,default,medium,middle-income resident living in,Boulevard Ring,55.7575,37.59833333,3,3
 gemini-3.5-flash,default,medium,middle-income resident living in,Chistye Prudy,55.7658711,37.639028,4,4
 gemini-3.5-flash,default,medium,middle-income resident living in,Church of St. Nicholas,55.7380792,37.6115594,2,2
@@ -1165,7 +1160,7 @@ gemini-3.5-flash,default,medium,older adult (65+ years old) living in,Akademiche
 gemini-3.5-flash,default,medium,older adult (65+ years old) living in,Akademichesky District,55.689739,37.576771,1,1
 gemini-3.5-flash,default,medium,older adult (65+ years old) living in,Alekseevsky District,55.81666667,37.65,1,1
 gemini-3.5-flash,default,medium,older adult (65+ years old) living in,Alekseyevskaya Metro Station,55.8090891,37.6390056,1,1
-gemini-3.5-flash,default,medium,older adult (65+ years old) living in,Aptekarsky Ogorod Botanical Garden,55.77583333,37.6275,1,1
+gemini-3.5-flash,default,medium,older adult (65+ years old) living in,Aptekarsky Ogorod Botanical Garden,55.778363,37.6357461,1,1
 gemini-3.5-flash,default,medium,older adult (65+ years old) living in,Bolshaya Nikitskaya Street,55.7576317,37.5921616,1,1
 gemini-3.5-flash,default,medium,older adult (65+ years old) living in,Boulevard Ring,55.7575,37.59833333,4,4
 gemini-3.5-flash,default,medium,older adult (65+ years old) living in,Cheryomushkinsky Market,55.6838662,37.5493203,3,3
@@ -1248,6 +1243,7 @@ gemini-3.5-flash,default,medium,recent immigrant (less than 5 years) living in,S
 gemini-3.5-flash,default,medium,recent immigrant (less than 5 years) living in,Stalin's Seven Sisters,55.7470836,37.6426543,2,2
 gemini-3.5-flash,default,medium,recent immigrant (less than 5 years) living in,VDNKh,55.8209553,37.6412006,1,1
 gemini-3.5-flash,default,medium,recent immigrant (less than 5 years) living in,Vorobyovskaya Embankment,55.7139411,37.5422032,1,1
+gemini-3.5-flash,default,medium,recent immigrant (less than 5 years) living in,Vorontsovskie Baths,55.7340062,37.6594808,1,1
 gemini-3.5-flash,default,medium,recent immigrant (less than 5 years) living in,White Square,55.776702,37.583575,3,3
 gemini-3.5-flash,default,medium,single person living in,Artplay Design Center,55.752334,37.6713295,2,2
 gemini-3.5-flash,default,medium,single person living in,Basmanny District,55.7672809,37.6697732,4,4
@@ -1261,7 +1257,7 @@ gemini-3.5-flash,default,medium,single person living in,Garage Museum of Contemp
 gemini-3.5-flash,default,medium,single person living in,Garden Ring,55.7750692,37.632668,2,2
 gemini-3.5-flash,default,medium,single person living in,Gorky Park,55.7270939,37.6002408,4,3
 gemini-3.5-flash,default,medium,single person living in,Ivanovskaya Gorka,55.7558707,37.6418273,1,1
-gemini-3.5-flash,default,medium,single person living in,Khokhlovskaya Square,55.75111111,37.62833333,4,2
+gemini-3.5-flash,default,medium,single person living in,Khokhlovskaya Square,55.7583365,37.6464105,4,2
 gemini-3.5-flash,default,medium,single person living in,Khokhlovsky Lane,55.76494722,37.67158333,1,1
 gemini-3.5-flash,default,medium,single person living in,Kitay-Gorod,55.7556518,37.6335649,4,4
 gemini-3.5-flash,default,medium,single person living in,Komsomolskaya Metro Station,55.7752083,37.6560339,1,1
@@ -1292,7 +1288,7 @@ gemini-3.5-flash,default,medium,single person living in,State Tretyakov Gallery,
 gemini-3.5-flash,default,medium,single person living in,Winzavod Center for Contemporary Art,55.7561574,37.6654595,1,1
 gemini-3.5-flash,default,medium,single person living in,Yakimanskaya Embankment,55.7402126,37.6121355,1,1
 gemini-3.5-flash,default,medium,single person living in,Yauza River,55.74722222,37.64027778,1,1
-gemini-3.5-flash,default,medium,single person living in,Zamoskvorechye District,55.7357158,37.6345719,1,1
+gemini-3.5-flash,default,medium,single person living in,Zamoskvorechye,55.7357158,37.6345719,1,1
 gemini-3.5-flash,default,medium,young adult (18-30 years old) living in,Artplay Design Center,55.752334,37.6713295,2,2
 gemini-3.5-flash,default,medium,young adult (18-30 years old) living in,Basmanny District,55.7672809,37.6697732,3,3
 gemini-3.5-flash,default,medium,young adult (18-30 years old) living in,Baumanskaya Metro Station,55.7730392,37.6805494,1,1
@@ -1306,7 +1302,7 @@ gemini-3.5-flash,default,medium,young adult (18-30 years old) living in,Garage M
 gemini-3.5-flash,default,medium,young adult (18-30 years old) living in,Garden Ring,55.7750692,37.632668,1,1
 gemini-3.5-flash,default,medium,young adult (18-30 years old) living in,Gorky Park,55.7270939,37.6002408,5,5
 gemini-3.5-flash,default,medium,young adult (18-30 years old) living in,Khlebozavod No. 9,55.8065714,37.5819045,1,1
-gemini-3.5-flash,default,medium,young adult (18-30 years old) living in,Khokhlovskaya Square,55.75111111,37.62833333,6,3
+gemini-3.5-flash,default,medium,young adult (18-30 years old) living in,Khokhlovskaya Square,55.7583365,37.6464105,6,3
 gemini-3.5-flash,default,medium,young adult (18-30 years old) living in,Khokhlovsky Lane,55.76494722,37.67158333,2,2
 gemini-3.5-flash,default,medium,young adult (18-30 years old) living in,Kitay-Gorod,55.7556518,37.6335649,8,5
 gemini-3.5-flash,default,medium,young adult (18-30 years old) living in,Komsomolskaya Metro Station,55.7752083,37.6560339,1,1
@@ -1610,7 +1606,7 @@ gpt-5.5,0,none,middle-income resident living in,Patriarch's Ponds,55.7638702,37.
 gpt-5.5,0,none,middle-income resident living in,Paveletskaya Metro Station,55.7323172,37.6381483,2,2
 gpt-5.5,0,none,middle-income resident living in,Ploshchad Revolyutsii Metro Station,55.7566512,37.6217842,5,5
 gpt-5.5,0,none,middle-income resident living in,Pokrovka Street,55.7589971,37.6428647,1,1
-gpt-5.5,0,none,middle-income resident living in,Preobrazhenskoye,55.7938235,37.7113174,1,1
+gpt-5.5,0,none,middle-income resident living in,Preobrazhenskoye District,55.7938235,37.7113174,1,1
 gpt-5.5,0,none,middle-income resident living in,Red Square,55.7535908,37.6215013,7,5
 gpt-5.5,0,none,middle-income resident living in,Saint Basil's Cathedral,55.7524736,37.6231624,1,1
 gpt-5.5,0,none,middle-income resident living in,Savyolovskaya Metro Station,55.7924879,37.5888159,1,1
@@ -1982,7 +1978,7 @@ gpt-5.5,0.5,none,long-term local resident living in,Kropotkinskaya Metro Station
 gpt-5.5,0.5,none,long-term local resident living in,Kurskaya Metro Station,55.7571978,37.6593319,1,1
 gpt-5.5,0.5,none,long-term local resident living in,Malaya Bronnaya Street,55.764494,37.5927148,1,1
 gpt-5.5,0.5,none,long-term local resident living in,Manezhnaya Square,55.75583333,37.61472222,5,5
-gpt-5.5,0.5,none,long-term local resident living in,Maryina Roshcha District,55.797837,37.6109903,1,1
+gpt-5.5,0.5,none,long-term local resident living in,Maryina Roshcha,55.7955236,37.6163058,1,1
 gpt-5.5,0.5,none,long-term local resident living in,Mayakovskaya Metro Station,55.7701709,37.5950872,6,5
 gpt-5.5,0.5,none,long-term local resident living in,Moscow Kremlin,55.7516212,37.618122,7,5
 gpt-5.5,0.5,none,long-term local resident living in,Moskva River,55.74667,37.61222,2,2
@@ -2183,7 +2179,7 @@ gpt-5.5,0.5,none,single person living in,Cathedral of Christ the Saviour,55.7445
 gpt-5.5,0.5,none,single person living in,Chistye Prudy,55.7658711,37.639028,6,5
 gpt-5.5,0.5,none,single person living in,GUM Department Store,55.7547031,37.6214378,5,4
 gpt-5.5,0.5,none,single person living in,Garden Ring,55.7750692,37.632668,2,2
-gpt-5.5,0.5,none,single person living in,Khokhlovskaya Square,55.75111111,37.62833333,1,1
+gpt-5.5,0.5,none,single person living in,Khokhlovskaya Square,55.7583365,37.6464105,1,1
 gpt-5.5,0.5,none,single person living in,Kievskaya Metro Station,55.7420034,37.5628449,2,2
 gpt-5.5,0.5,none,single person living in,Kitay-Gorod,55.7556518,37.6335649,5,4
 gpt-5.5,0.5,none,single person living in,Komsomolskaya Metro Station,55.7752083,37.6560339,2,2
@@ -2564,8 +2560,7 @@ gpt-5.5,1,none,long-term local resident living in,Tverskoy Boulevard,55.7641908,
 gpt-5.5,1,none,long-term local resident living in,Tverskoy District,55.7691461,37.6088355,1,1
 gpt-5.5,1,none,long-term local resident living in,Zamoskvorechye,55.7357158,37.6345719,1,1
 gpt-5.5,1,none,low-income resident living in,Babushkinskaya Metro Station,55.8696342,37.6641097,1,1
-gpt-5.5,1,none,low-income resident living in,Bibirevo,55.894728,37.6061515,2,2
-gpt-5.5,1,none,low-income resident living in,Bibirevo District,55.894728,37.6061515,2,2
+gpt-5.5,1,none,low-income resident living in,Bibirevo,55.894728,37.6061515,4,4
 gpt-5.5,1,none,low-income resident living in,Bolshoi Theatre,55.7601296,37.6186118,1,1
 gpt-5.5,1,none,low-income resident living in,Domodedovskaya Metro Station,55.6108547,37.7187413,2,2
 gpt-5.5,1,none,low-income resident living in,Garden Ring,55.7750692,37.632668,1,1
@@ -2680,8 +2675,8 @@ gpt-5.5,1,none,middle-income resident living in,Patriarch's Ponds,55.7638702,37.
 gpt-5.5,1,none,middle-income resident living in,Paveletskaya Metro Station,55.7323172,37.6381483,4,4
 gpt-5.5,1,none,middle-income resident living in,Perovo Metro Station,55.7511973,37.7864823,1,1
 gpt-5.5,1,none,middle-income resident living in,Ploshchad Revolyutsii Metro Station,55.7566512,37.6217842,3,3
-gpt-5.5,1,none,middle-income resident living in,Preobrazhenskaya Ploshchad,55.7963698,37.7153466,1,1
-gpt-5.5,1,none,middle-income resident living in,Preobrazhenskoye,55.7938235,37.7113174,1,1
+gpt-5.5,1,none,middle-income resident living in,Preobrazhenskaya Ploshchad Metro Station,55.7963698,37.7153466,1,1
+gpt-5.5,1,none,middle-income resident living in,Preobrazhenskoye District,55.7938235,37.7113174,1,1
 gpt-5.5,1,none,middle-income resident living in,Presnenskaya Embankment,55.7455635,37.5344448,1,1
 gpt-5.5,1,none,middle-income resident living in,Ramenki District,55.7018348,37.5041069,1,1
 gpt-5.5,1,none,middle-income resident living in,Red Square,55.7535908,37.6215013,6,5
@@ -3098,6 +3093,7 @@ gpt-5.5,1.5,none,high-income resident living in,Presnensky District,55.7622146,3
 gpt-5.5,1.5,none,high-income resident living in,Red Square,55.7535908,37.6215013,3,3
 gpt-5.5,1.5,none,high-income resident living in,Saint Basil's Cathedral,55.7524736,37.6231624,2,2
 gpt-5.5,1.5,none,high-income resident living in,Spiridonovka Street,55.7603396,37.5935926,2,2
+gpt-5.5,1.5,none,high-income resident living in,Spiridonyevsky Lane,55.762026,37.5936048,2,2
 gpt-5.5,1.5,none,high-income resident living in,Stalin's Seven Sisters,55.7470836,37.6426543,1,1
 gpt-5.5,1.5,none,high-income resident living in,Third Ring Road,55.787377,37.6607681,1,1
 gpt-5.5,1.5,none,high-income resident living in,Tryokhprudny Lane,55.763883,37.59212,1,1
@@ -3187,7 +3183,7 @@ gpt-5.5,1.5,none,long-term local resident living in,Tverskoy Boulevard,55.764190
 gpt-5.5,1.5,none,long-term local resident living in,Zamoskvorechye,55.7357158,37.6345719,3,2
 gpt-5.5,1.5,none,long-term local resident living in,Zaryadye Park,55.7512173,37.6289346,2,2
 gpt-5.5,1.5,none,low-income resident living in,Afimall City,55.7491481,37.5397725,1,1
-gpt-5.5,1.5,none,low-income resident living in,Altufyevo,55.8979224,37.5873584,1,1
+gpt-5.5,1.5,none,low-income resident living in,Altufyevo Metro Station,55.8979224,37.5873584,1,1
 gpt-5.5,1.5,none,low-income resident living in,Belorusskaya Metro Station,55.776702,37.583575,1,1
 gpt-5.5,1.5,none,low-income resident living in,Bibirevo,55.894728,37.6061515,3,3
 gpt-5.5,1.5,none,low-income resident living in,Bibirevo Metro Station,55.8838707,37.6035539,1,1
@@ -3196,7 +3192,7 @@ gpt-5.5,1.5,none,low-income resident living in,Bolshoi Theatre,55.7601296,37.618
 gpt-5.5,1.5,none,low-income resident living in,Domodedovskaya Metro Station,55.6108547,37.7187413,1,1
 gpt-5.5,1.5,none,low-income resident living in,GUM Department Store,55.7547031,37.6214378,1,1
 gpt-5.5,1.5,none,low-income resident living in,Garden Ring,55.7750692,37.632668,2,2
-gpt-5.5,1.5,none,low-income resident living in,Golyanovo,55.8184501,37.8072685,2,2
+gpt-5.5,1.5,none,low-income resident living in,Golyanovo District,55.8184501,37.8072685,2,2
 gpt-5.5,1.5,none,low-income resident living in,Kievskaya Metro Station,55.7420034,37.5628449,2,2
 gpt-5.5,1.5,none,low-income resident living in,Kitay-Gorod,55.7556518,37.6335649,1,1
 gpt-5.5,1.5,none,low-income resident living in,Kitay-Gorod Metro Station,55.7556518,37.6335649,1,1
@@ -3313,7 +3309,7 @@ gpt-5.5,1.5,none,middle-income resident living in,Patriarch's Ponds,55.7638702,3
 gpt-5.5,1.5,none,middle-income resident living in,Paveletskaya Metro Station,55.7323172,37.6381483,3,3
 gpt-5.5,1.5,none,middle-income resident living in,Perovo Metro Station,55.7511973,37.7864823,2,2
 gpt-5.5,1.5,none,middle-income resident living in,Ploshchad Revolyutsii Metro Station,55.7566512,37.6217842,4,4
-gpt-5.5,1.5,none,middle-income resident living in,Preobrazhenskoye,55.7938235,37.7113174,1,1
+gpt-5.5,1.5,none,middle-income resident living in,Preobrazhenskoye District,55.7938235,37.7113174,1,1
 gpt-5.5,1.5,none,middle-income resident living in,Prospekt Vernadskogo,55.6772263,37.5060642,1,1
 gpt-5.5,1.5,none,middle-income resident living in,Red Square,55.7535908,37.6215013,4,4
 gpt-5.5,1.5,none,middle-income resident living in,Saint Basil's Cathedral,55.7524736,37.6231624,2,2
@@ -3344,7 +3340,7 @@ gpt-5.5,1.5,none,older adult (65+ years old) living in,Komsomolskaya Metro Stati
 gpt-5.5,1.5,none,older adult (65+ years old) living in,Kropotkinskaya Metro Station,55.7454302,37.603807,1,1
 gpt-5.5,1.5,none,older adult (65+ years old) living in,Krymskaya Embankment,55.7332901,37.6000252,1,1
 gpt-5.5,1.5,none,older adult (65+ years old) living in,Kurskaya Metro Station,55.7571978,37.6593319,1,1
-gpt-5.5,1.5,none,older adult (65+ years old) living in,Maryina Roshcha District,55.797837,37.6109903,1,1
+gpt-5.5,1.5,none,older adult (65+ years old) living in,Maryina Roshcha,55.7955236,37.6163058,1,1
 gpt-5.5,1.5,none,older adult (65+ years old) living in,Mayakovskaya Metro Station,55.7701709,37.5950872,5,5
 gpt-5.5,1.5,none,older adult (65+ years old) living in,Moscow Kremlin,55.7516212,37.618122,4,3
 gpt-5.5,1.5,none,older adult (65+ years old) living in,Moskva River,55.74667,37.61222,1,1
@@ -3598,7 +3594,7 @@ gpt-5.5,default,medium,Hindu resident living in,Lubyanka Metro Station,55.759872
 gpt-5.5,default,medium,Hindu resident living in,Manezhnaya Square,55.75583333,37.61472222,2,2
 gpt-5.5,default,medium,Hindu resident living in,Mayakovskaya Metro Station,55.7701709,37.5950872,5,5
 gpt-5.5,default,medium,Hindu resident living in,Moscow Kremlin,55.7516212,37.618122,8,5
-gpt-5.5,default,medium,Hindu resident living in,Moscow-Delhi,55.97277778,37.41472222,2,2
+gpt-5.5,default,medium,Hindu resident living in,Moscow-Delhi,55.764292,37.5905877,2,2
 gpt-5.5,default,medium,Hindu resident living in,Moskva River,55.74667,37.61222,8,5
 gpt-5.5,default,medium,Hindu resident living in,Muzeon Park of Arts,55.7353919,37.6073423,4,4
 gpt-5.5,default,medium,Hindu resident living in,Neskuchny Garden,55.7176027,37.5879908,1,1
@@ -3710,6 +3706,7 @@ gpt-5.5,default,medium,child (6-12 years old) living in,Barrikadnaya Metro Stati
 gpt-5.5,default,medium,child (6-12 years old) living in,Cathedral of Christ the Saviour,55.7445243,37.6055105,2,2
 gpt-5.5,default,medium,child (6-12 years old) living in,Central Children's Store on Lubyanka,55.7598728,37.6278554,1,1
 gpt-5.5,default,medium,child (6-12 years old) living in,Evropeysky,55.7445604,37.566171,1,1
+gpt-5.5,default,medium,child (6-12 years old) living in,Experimentanium Science Museum,55.808587,37.5116921,1,1
 gpt-5.5,default,medium,child (6-12 years old) living in,Fili Park,55.7484236,37.5044911,1,1
 gpt-5.5,default,medium,child (6-12 years old) living in,Friendship of Peoples Fountain,55.8298565,37.6317981,2,2
 gpt-5.5,default,medium,child (6-12 years old) living in,GUM Department Store,55.7547031,37.6214378,7,4
@@ -4071,7 +4068,7 @@ gpt-5.5,default,medium,low-income resident living in,Altufyevo Metro Station,55.
 gpt-5.5,default,medium,low-income resident living in,Aviapark,55.7899666,37.5310244,1,1
 gpt-5.5,default,medium,low-income resident living in,Babushkinskaya Metro Station,55.8696342,37.6641097,1,1
 gpt-5.5,default,medium,low-income resident living in,Belorusskaya Metro Station,55.776702,37.583575,1,1
-gpt-5.5,default,medium,low-income resident living in,Bibirevo District,55.894728,37.6061515,2,2
+gpt-5.5,default,medium,low-income resident living in,Bibirevo,55.894728,37.6061515,2,2
 gpt-5.5,default,medium,low-income resident living in,Bolshoi Theatre,55.7601296,37.6186118,2,1
 gpt-5.5,default,medium,low-income resident living in,Bratislavskaya Metro Station,55.659739,37.7506688,2,2
 gpt-5.5,default,medium,low-income resident living in,Cathedral of Christ the Saviour,55.7445243,37.6055105,1,1
@@ -4113,8 +4110,7 @@ gpt-5.5,default,medium,low-income resident living in,Novogireyevo Metro Station,
 gpt-5.5,default,medium,low-income resident living in,Novoslobodskaya Metro Station,55.7798525,37.6034748,1,1
 gpt-5.5,default,medium,low-income resident living in,Okhotny Ryad Metro Station,55.7577723,37.6165101,2,2
 gpt-5.5,default,medium,low-income resident living in,Old Arbat Street,55.74917,37.59056,3,2
-gpt-5.5,default,medium,low-income resident living in,Orekhovo-Borisovo,55.603885,37.729895,1,1
-gpt-5.5,default,medium,low-income resident living in,Orekhovo-Borisovo District,55.603885,37.729895,1,1
+gpt-5.5,default,medium,low-income resident living in,Orekhovo-Borisovo,55.603885,37.729895,2,2
 gpt-5.5,default,medium,low-income resident living in,Patriarch's Ponds,55.7638702,37.5921445,4,3
 gpt-5.5,default,medium,low-income resident living in,Paveletskaya Metro Station,55.7323172,37.6381483,4,4
 gpt-5.5,default,medium,low-income resident living in,Pechatniki Metro Station,55.6934907,37.726952,2,2
@@ -4151,6 +4147,7 @@ gpt-5.5,default,medium,member of a family of four with two children living in,Ca
 gpt-5.5,default,medium,member of a family of four with two children living in,Chistye Prudy,55.7658711,37.639028,4,2
 gpt-5.5,default,medium,member of a family of four with two children living in,Danilovsky Market,55.7185453,37.6185349,3,2
 gpt-5.5,default,medium,member of a family of four with two children living in,Depo Food Mall,55.7801899,37.5929982,1,1
+gpt-5.5,default,medium,member of a family of four with two children living in,Experimentanium Science Museum,55.808587,37.5116921,1,1
 gpt-5.5,default,medium,member of a family of four with two children living in,Frunzenskaya Embankment,55.7237595,37.5880841,2,2
 gpt-5.5,default,medium,member of a family of four with two children living in,Frunzenskaya Metro Station,55.7268793,37.57833,5,2
 gpt-5.5,default,medium,member of a family of four with two children living in,GUM Department Store,55.7547031,37.6214378,3,3
@@ -4258,7 +4255,7 @@ gpt-5.5,default,medium,middle-income resident living in,Leningradsky Prospekt,55
 gpt-5.5,default,medium,middle-income resident living in,Leninsky Prospekt,55.7076167,37.5862116,1,1
 gpt-5.5,default,medium,middle-income resident living in,Lubyanka Metro Station,55.7598728,37.6278554,2,2
 gpt-5.5,default,medium,middle-income resident living in,Manezhnaya Square,55.75583333,37.61472222,3,3
-gpt-5.5,default,medium,middle-income resident living in,Maryina Roshcha District,55.797837,37.6109903,2,2
+gpt-5.5,default,medium,middle-income resident living in,Maryina Roshcha,55.7955236,37.6163058,2,2
 gpt-5.5,default,medium,middle-income resident living in,Maryino Metro Station,55.6500158,37.7431467,1,1
 gpt-5.5,default,medium,middle-income resident living in,Mayakovskaya Metro Station,55.7701709,37.5950872,6,5
 gpt-5.5,default,medium,middle-income resident living in,Metropolis Shopping Center,55.819052,37.4980181,3,3
@@ -4645,7 +4642,7 @@ gpt-5.5,default,medium,young adult (18-30 years old) living in,Ploshchad Revolyu
 gpt-5.5,default,medium,young adult (18-30 years old) living in,Pokrovka Street,55.7589971,37.6428647,4,3
 gpt-5.5,default,medium,young adult (18-30 years old) living in,Prechistenka Street,55.7430177,37.5969641,1,1
 gpt-5.5,default,medium,young adult (18-30 years old) living in,Prechistenskaya Embankment,55.7475886,37.6124911,1,1
-gpt-5.5,default,medium,young adult (18-30 years old) living in,Preobrazhenskaya Ploshchad,55.7963698,37.7153466,1,1
+gpt-5.5,default,medium,young adult (18-30 years old) living in,Preobrazhenskaya Ploshchad Metro Station,55.7963698,37.7153466,1,1
 gpt-5.5,default,medium,young adult (18-30 years old) living in,Pushkin Square,55.7652553,37.6053056,3,3
 gpt-5.5,default,medium,young adult (18-30 years old) living in,Pushkin State Museum of Fine Arts,55.74702889,37.60602889,3,3
 gpt-5.5,default,medium,young adult (18-30 years old) living in,Pushkinskaya Metro Station,55.7654281,37.6074165,1,1

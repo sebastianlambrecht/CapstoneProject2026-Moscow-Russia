@@ -14,8 +14,8 @@ discover_moscow_visitor_guide.txt,Discover Moscow,websites,https://discover.mosc
 discover_moscow_visitor_guide.txt,Discover Moscow,websites,https://discover.moscow/a-first-time-visitors-guide-to-moscow,Hotel Metropol Moscow,Metropol Hotel,hotel,1,55.7584264,37.621488,True,Nominatim (OSM-Core:relation/85761)
 discover_moscow_visitor_guide.txt,Discover Moscow,websites,https://discover.moscow/a-first-time-visitors-guide-to-moscow,Iberian Gate,Zero Kilometre marker,landmark,1,55.7556544,37.6180114,True,Nominatim (OSM-Core:relation/1932724)
 discover_moscow_visitor_guide.txt,Discover Moscow,websites,https://discover.moscow/a-first-time-visitors-guide-to-moscow,Khamovniki,Khamovniki,district,1,55.729229,37.5729484,True,Nominatim (OSM-Core:relation/1255987)
-discover_moscow_visitor_guide.txt,Discover Moscow,websites,https://discover.moscow/a-first-time-visitors-guide-to-moscow,Khitrovskaya Square,Khitrovskaya Square,square,1,55.7525,37.64277778,True,wiki:en:16899016
-discover_moscow_visitor_guide.txt,Discover Moscow,websites,https://discover.moscow/a-first-time-visitors-guide-to-moscow,Khokhlovskaya Square,Khokhlovskaya Square,square,1,55.75111111,37.62833333,True,wiki:en:2062191
+discover_moscow_visitor_guide.txt,Discover Moscow,websites,https://discover.moscow/a-first-time-visitors-guide-to-moscow,Khitrovka,Khitrovskaya Square,square,1,55.7525,37.64277778,True,wiki:en:16899016
+discover_moscow_visitor_guide.txt,Discover Moscow,websites,https://discover.moscow/a-first-time-visitors-guide-to-moscow,Khokhlovskaya Square,Khokhlovskaya Square,square,1,55.7583365,37.6464105,True,Nominatim (OSM-Core:relation/8692834)
 discover_moscow_visitor_guide.txt,Discover Moscow,websites,https://discover.moscow/a-first-time-visitors-guide-to-moscow,Kitai-Gorod Wall,Kitai-Gorod wall,historic wall,1,55.75583333,37.62388889,True,wiki:en:2267003
 discover_moscow_visitor_guide.txt,Discover Moscow,websites,https://discover.moscow/a-first-time-visitors-guide-to-moscow,Kitay-Gorod Metro Station,Kitai-Gorod,metro station,2,55.7556518,37.6335649,True,Nominatim (OSM-Core:node/5176322725)
 discover_moscow_visitor_guide.txt,Discover Moscow,websites,https://discover.moscow/a-first-time-visitors-guide-to-moscow,Kropotkinskaya Metro Station,Kropotkinskaya,metro station,1,55.7454302,37.603807,True,Nominatim (OSM-Core:node/278692957)
@@ -453,7 +453,7 @@ moscow_wikipedia.txt,Wikipedia,websites,https://en.wikipedia.org/wiki/Moscow,Mos
 moscow_wikipedia.txt,Wikipedia,websites,https://en.wikipedia.org/wiki/Moscow,Moscow Engineering Physics Institute,Moscow Engineering Physics Institute,university,1,55.650479,37.6658341,True,Nominatim (OSM-Core:relation/2784645)
 moscow_wikipedia.txt,Wikipedia,websites,https://en.wikipedia.org/wiki/Moscow,Moscow International Business Center,Moscow International Business Center,business district,3,55.7455635,37.5344448,True,Nominatim (OSM-Core:way/1458457145)
 moscow_wikipedia.txt,Wikipedia,websites,https://en.wikipedia.org/wiki/Moscow,Moscow International House of Music,Moscow International Performance Arts Center,concert hall,1,55.7332548,37.6446183,True,Nominatim (OSM-Core:way/35983848)
-moscow_wikipedia.txt,Wikipedia,websites,https://en.wikipedia.org/wiki/Moscow,Moscow Jewelry Factory,Moscow Jewelry Factory,industrial facility,1,55.76055556,37.61972222,True,wiki:en:12262205
+moscow_wikipedia.txt,Wikipedia,websites,https://en.wikipedia.org/wiki/Moscow,Moscow Jewelry Factory,Moscow Jewelry Factory,industrial facility,1,55.6817901,37.630842,True,Nominatim (OSM-Core:way/34923316)
 moscow_wikipedia.txt,Wikipedia,websites,https://en.wikipedia.org/wiki/Moscow,Moscow Kremlin,Moscow Kremlin,fortress/landmark,9,55.7516212,37.618122,True,Nominatim (OSM-Core:relation/1360641)
 moscow_wikipedia.txt,Wikipedia,websites,https://en.wikipedia.org/wiki/Moscow,Moscow Manege,Moscow Manege,building/landmark,1,55.7534654,37.6123262,True,Nominatim (OSM-Core:relation/3062892)
 moscow_wikipedia.txt,Wikipedia,websites,https://en.wikipedia.org/wiki/Moscow,Moscow State Institute of International Relations,Moscow State Institute of International Relations,university,1,55.6725952,37.4857089,True,Nominatim (OSM-Core:relation/2799810)
@@ -488,7 +488,7 @@ moscow_wikipedia.txt,Wikipedia,websites,https://en.wikipedia.org/wiki/Moscow,Pro
 moscow_wikipedia.txt,Wikipedia,websites,https://en.wikipedia.org/wiki/Moscow,Pushkin State Museum of Fine Arts,Pushkin Museum of Fine Arts,museum,1,55.74702889,37.60602889,True,wiki:en:52793
 moscow_wikipedia.txt,Wikipedia,websites,https://en.wikipedia.org/wiki/Moscow,Red Square,Red Square,square,6,55.7535908,37.6215013,True,Nominatim (OSM-Core:relation/1577673)
 moscow_wikipedia.txt,Wikipedia,websites,https://en.wikipedia.org/wiki/Moscow,Rizhsky Railway Terminal,Rizhsky,railway station,1,55.79277778,37.6325,True,wiki:en:8392801
-moscow_wikipedia.txt,Wikipedia,websites,https://en.wikipedia.org/wiki/Moscow,Russian Academy of Sciences headquarters,headquarters of the Russian Academy of Sciences,building,1,55.7108089,37.5789699,True,Nominatim (OSM-Core:relation/7394180)
+moscow_wikipedia.txt,Wikipedia,websites,https://en.wikipedia.org/wiki/Moscow,Russian Academy of Sciences,headquarters of the Russian Academy of Sciences,building,1,55.7108089,37.5789699,True,Nominatim (OSM-Core:relation/7394180)
 moscow_wikipedia.txt,Wikipedia,websites,https://en.wikipedia.org/wiki/Moscow,Russian State Library,Russian State Library,library,1,55.7516631,37.6095344,True,Nominatim (OSM-Core:node/3170285115)
 moscow_wikipedia.txt,Wikipedia,websites,https://en.wikipedia.org/wiki/Moscow,Saint Basil's Cathedral,Saint Basil's Cathedral,religious site,3,55.7524736,37.6231624,True,Nominatim (OSM-Core:relation/3030568)
 moscow_wikipedia.txt,Wikipedia,websites,https://en.wikipedia.org/wiki/Moscow,Savyolovskaya Metro Station,Savyolovskaya station,metro station,1,55.7924879,37.5888159,True,Nominatim (OSM-Core:node/296956169)
@@ -577,12 +577,12 @@ moscow_wikitravel.txt,Wikitravel,websites,https://wikitravel.org/en/Moscow,Chkal
 moscow_wikitravel.txt,Wikitravel,websites,https://wikitravel.org/en/Moscow,Church of St. Barbara on Varvarka,Church of the Martyr Barbara,religious site,1,55.75583333,37.62388889,True,wiki:en:2267003
 moscow_wikitravel.txt,Wikitravel,websites,https://wikitravel.org/en/Moscow,Church of St. George on Pskov Hill,Church of Saint George on Pskov Hill,religious site,1,55.75,37.6158,True,wiki:en:610450
 moscow_wikitravel.txt,Wikitravel,websites,https://wikitravel.org/en/Moscow,Church of the Ascension (Kolomenskoye),Church of the Ascension,religious site,2,55.6672684,37.6707849,True,Nominatim (OSM-Core:relation/21844010)
+moscow_wikitravel.txt,Wikitravel,websites,https://wikitravel.org/en/Moscow,Cosmonautics and Aviation Centre,VDNKh Space Museum,museum,1,55.82972222,37.63222222,True,wiki:en:2494109
 moscow_wikitravel.txt,Wikitravel,websites,https://wikitravel.org/en/Moscow,Derbenevskaya Street,Derbenevskaya street,street,1,55.7175334,37.6433584,True,Nominatim (OSM-Core:node/2023211069)
 moscow_wikitravel.txt,Wikitravel,websites,https://wikitravel.org/en/Moscow,Diamond Fund,Diamond Fund,museum,2,55.749614,37.613758,True,Nominatim (OSM-Core:node/4988219028)
 moscow_wikitravel.txt,Wikitravel,websites,https://wikitravel.org/en/Moscow,Domodedovskaya Metro Station,Domodedovskaya Metro Station,metro station,4,55.6108547,37.7187413,True,Nominatim (OSM-Core:node/305486163)
 moscow_wikitravel.txt,Wikitravel,websites,https://wikitravel.org/en/Moscow,Dormition Cathedral,Assumption Cathedral,religious site,1,55.7509249,37.6170669,True,Nominatim (OSM-Core:relation/3028585)
 moscow_wikitravel.txt,Wikitravel,websites,https://wikitravel.org/en/Moscow,Dostoevskaya Metro Station,Dostoyevskaya metro,metro station,1,55.7816,37.6151,True,wiki:en:23751225
-moscow_wikitravel.txt,Wikitravel,websites,https://wikitravel.org/en/Moscow,Eliseyevsky Store,Yeliseev Grocery Store,landmark,1,55.75888889,37.58055556,True,wiki:en:83842726
 moscow_wikitravel.txt,Wikitravel,websites,https://wikitravel.org/en/Moscow,Frunzenskaya Metro Station,Frunzenskaya,metro station,1,55.7268793,37.57833,True,Nominatim (OSM-Core:node/278693056)
 moscow_wikitravel.txt,Wikitravel,websites,https://wikitravel.org/en/Moscow,GUM Department Store,Bosco rink on Red Square,landmark,1,55.7547031,37.6214378,True,Nominatim (OSM-Core:relation/3330565)
 moscow_wikitravel.txt,Wikitravel,websites,https://wikitravel.org/en/Moscow,Garage Museum of Contemporary Art,Garage Museum of Contemporary Art,museum,1,55.7279251,37.6017678,True,Nominatim (OSM-Core:way/48503927)
@@ -593,7 +593,7 @@ moscow_wikitravel.txt,Wikitravel,websites,https://wikitravel.org/en/Moscow,Great
 moscow_wikitravel.txt,Wikitravel,websites,https://wikitravel.org/en/Moscow,Great Moscow State Circus,Great Moscow State Circus,landmark,1,55.6944598,37.5402394,True,Nominatim (OSM-Core:way/155217637)
 moscow_wikitravel.txt,Wikitravel,websites,https://wikitravel.org/en/Moscow,Hermitage Garden,Hermitage Garden,garden,1,55.7707449,37.6090326,True,Nominatim (OSM-Core:relation/6741551)
 moscow_wikitravel.txt,Wikitravel,websites,https://wikitravel.org/en/Moscow,Hotel Ukraina,Hotel Ukraina,hotel,2,55.7514562,37.5654894,True,Nominatim (OSM-Core:relation/3889572)
-moscow_wikitravel.txt,Wikitravel,websites,https://wikitravel.org/en/Moscow,House with Animals,House With Animals,landmark,1,55.72569444,37.67347222,True,wiki:en:142008
+moscow_wikitravel.txt,Wikitravel,websites,https://wikitravel.org/en/Moscow,House with Animals,House With Animals,landmark,1,55.7599542,37.6444193,True,Nominatim (OSM-Core:way/45256537)
 moscow_wikitravel.txt,Wikitravel,websites,https://wikitravel.org/en/Moscow,Institute of Russian Realist Art,Institute of Russian Realist Art,museum,1,55.72,37.65,True,wiki:en:36003977
 moscow_wikitravel.txt,Wikitravel,websites,https://wikitravel.org/en/Moscow,Ivan the Great Bell Tower,Bell Tower,landmark,3,55.7507151,37.6182122,True,Nominatim (OSM-Core:relation/1359281)
 moscow_wikitravel.txt,Wikitravel,websites,https://wikitravel.org/en/Moscow,Izmaylovo Kremlin,Kremlin in Izmailovo,landmark,4,55.77694444,37.74666667,True,wiki:en:23016983
@@ -617,7 +617,7 @@ moscow_wikitravel.txt,Wikitravel,websites,https://wikitravel.org/en/Moscow,Kreml
 moscow_wikitravel.txt,Wikitravel,websites,https://wikitravel.org/en/Moscow,Krestyanskaya Square,Krest'yanskaya Ploshchad',square,1,55.7331,37.6673,True,wiki:en:4757965
 moscow_wikitravel.txt,Wikitravel,websites,https://wikitravel.org/en/Moscow,Kropotkinskaya Metro Station,Kropotkinskaya,metro station,5,55.7454302,37.603807,True,Nominatim (OSM-Core:node/278692957)
 moscow_wikitravel.txt,Wikitravel,websites,https://wikitravel.org/en/Moscow,Krymskaya Embankment,Krymskaya Naberezhnaya,street,1,55.7332901,37.6000252,True,Nominatim (OSM-Core:way/239077210)
-moscow_wikitravel.txt,Wikitravel,websites,https://wikitravel.org/en/Moscow,Krymsky Val Street,Ulitsa Krymskiy Val,street,1,55.7309816,37.6097997,True,Nominatim (OSM-Core:node/2481112872)
+moscow_wikitravel.txt,Wikitravel,websites,https://wikitravel.org/en/Moscow,Krymsky Val,Ulitsa Krymskiy Val,street,1,55.7309816,37.6097997,True,Nominatim (OSM-Core:node/2481112872)
 moscow_wikitravel.txt,Wikitravel,websites,https://wikitravel.org/en/Moscow,Kurskaya Metro Station,Kurskaya,metro station,3,55.7571978,37.6593319,True,Nominatim (OSM-Core:node/1123660474)
 moscow_wikitravel.txt,Wikitravel,websites,https://wikitravel.org/en/Moscow,Kursky Railway Terminal,Kursky,train station,2,55.7575,37.66056,True,wiki:ru:376957
 moscow_wikitravel.txt,Wikitravel,websites,https://wikitravel.org/en/Moscow,Kutuzovskaya Metro Station,Kutuzovskaya,metro station,1,55.7399906,37.5343862,True,Nominatim (OSM-Core:node/241158369)
@@ -636,7 +636,7 @@ moscow_wikitravel.txt,Wikitravel,websites,https://wikitravel.org/en/Moscow,Lunar
 moscow_wikitravel.txt,Wikitravel,websites,https://wikitravel.org/en/Moscow,Luzhkov Bridge,Luzhkov Bridge,bridge,2,55.7443494,37.6186517,True,Nominatim (OSM-Core:relation/1907260)
 moscow_wikitravel.txt,Wikitravel,websites,https://wikitravel.org/en/Moscow,Luzhniki Olympic Complex,Luzhniki,landmark,1,55.718484,37.5508158,True,Nominatim (OSM-Core:relation/2818897)
 moscow_wikitravel.txt,Wikitravel,websites,https://wikitravel.org/en/Moscow,Malaya Bronnaya Street,Malaya Bronnaya street,street,1,55.764494,37.5927148,True,Nominatim (OSM-Core:way/23387837)
-moscow_wikitravel.txt,Wikitravel,websites,https://wikitravel.org/en/Moscow,Malenkovskaya Railway Station,Malenkovskaya,train station,1,55.77638889,37.58027778,True,wiki:en:8392086
+moscow_wikitravel.txt,Wikitravel,websites,https://wikitravel.org/en/Moscow,Malenkovskaya Railway Station,Malenkovskaya,train station,1,55.8143703,37.6576384,True,Nominatim (OSM-Core:node/4108855594)
 moscow_wikitravel.txt,Wikitravel,websites,https://wikitravel.org/en/Moscow,Maly Theatre,Maly,theatre,2,55.7597497,37.6206313,True,Nominatim (OSM-Core:relation/85762)
 moscow_wikitravel.txt,Wikitravel,websites,https://wikitravel.org/en/Moscow,Maryina Roshcha Metro Station,Maryina Roshcha,metro station,1,55.7955236,37.6163058,True,Nominatim (OSM-Core:node/773136965)
 moscow_wikitravel.txt,Wikitravel,websites,https://wikitravel.org/en/Moscow,Mayakovskaya Metro Station,Mayakovskaya,metro station,4,55.7701709,37.5950872,True,Nominatim (OSM-Core:node/291687455)
@@ -656,7 +656,7 @@ moscow_wikitravel.txt,Wikitravel,websites,https://wikitravel.org/en/Moscow,Mosco
 moscow_wikitravel.txt,Wikitravel,websites,https://wikitravel.org/en/Moscow,Moscow Satire Theatre,Satire Theatre,theatre,1,55.7683955,37.595425,True,Nominatim (OSM-Core:relation/16682983)
 moscow_wikitravel.txt,Wikitravel,websites,https://wikitravel.org/en/Moscow,Moscow Zoo,Moscow Zoo,zoo,2,55.7633736,37.5763218,True,Nominatim (OSM-Core:relation/1785922)
 moscow_wikitravel.txt,Wikitravel,websites,https://wikitravel.org/en/Moscow,Moskva River,Moskva River; Moscow river,river,7,55.74667,37.61222,True,wiki:ru:95754
-moscow_wikitravel.txt,Wikitravel,websites,https://wikitravel.org/en/Moscow,Moskva-3 Railway Station,Moskva-3 train stations,train station,1,55.77638889,37.58027778,True,wiki:en:8392086
+moscow_wikitravel.txt,Wikitravel,websites,https://wikitravel.org/en/Moscow,Moskva-3 Railway Station,Moskva-3 train stations,train station,1,55.7786219,37.6727186,True,Nominatim (OSM-Core:relation/12712588)
 moscow_wikitravel.txt,Wikitravel,websites,https://wikitravel.org/en/Moscow,Mossovet Theatre,Mossovet Theatre,theatre,1,55.7680642,37.5966898,True,Nominatim (OSM-Core:relation/16682982)
 moscow_wikitravel.txt,Wikitravel,websites,https://wikitravel.org/en/Moscow,Museum of Soviet Arcade Machines,Museum of Soviet Arcade Machines,museum,1,55.8337789,37.6267796,True,Nominatim (OSM-Core:node/3876474244)
 moscow_wikitravel.txt,Wikitravel,websites,https://wikitravel.org/en/Moscow,Muzeon Park of Arts,Garden of Fallen Monuments,park,3,55.7353919,37.6073423,True,Nominatim (OSM-Core:relation/3224482)
@@ -699,6 +699,7 @@ moscow_wikitravel.txt,Wikitravel,websites,https://wikitravel.org/en/Moscow,Red S
 moscow_wikitravel.txt,Wikitravel,websites,https://wikitravel.org/en/Moscow,Rizhskaya Metro Station,Rizhskaya,metro station,1,55.7937015,37.6364976,True,Nominatim (OSM-Core:node/277499099)
 moscow_wikitravel.txt,Wikitravel,websites,https://wikitravel.org/en/Moscow,Rizhsky Railway Terminal,Rizhsky,train station,1,55.79277778,37.6325,True,wiki:en:8392801
 moscow_wikitravel.txt,Wikitravel,websites,https://wikitravel.org/en/Moscow,Russian State Library,Russian State Library,library,1,55.7516631,37.6095344,True,Nominatim (OSM-Core:node/3170285115)
+moscow_wikitravel.txt,Wikitravel,websites,https://wikitravel.org/en/Moscow,Rzhevskie Baths,Rzhevskye Baths,building,1,55.7867506,37.6312642,True,Nominatim (OSM-Core:node/4297185589)
 moscow_wikitravel.txt,Wikitravel,websites,https://wikitravel.org/en/Moscow,Saint Basil's Cathedral,St. Basil's Cathedral; Pokrovsky Cathedral,religious site,2,55.7524736,37.6231624,True,Nominatim (OSM-Core:relation/3030568)
 moscow_wikitravel.txt,Wikitravel,websites,https://wikitravel.org/en/Moscow,Salaryevo Metro Station,Salaryevo Metro Station,metro station,1,55.621922,37.4241868,True,Nominatim (OSM-Core:node/4006225428)
 moscow_wikitravel.txt,Wikitravel,websites,https://wikitravel.org/en/Moscow,Sanduny Baths,Sandunovskye Baths,building,1,55.7640642,37.6202171,True,Nominatim (OSM-Core:node/4566906112)
@@ -717,7 +718,7 @@ moscow_wikitravel.txt,Wikitravel,websites,https://wikitravel.org/en/Moscow,Spass
 moscow_wikitravel.txt,Wikitravel,websites,https://wikitravel.org/en/Moscow,Sportivnaya Metro Station,Sportivnaya,metro station,1,55.7233833,37.5642133,True,Nominatim (OSM-Core:node/278693055)
 moscow_wikitravel.txt,Wikitravel,websites,https://wikitravel.org/en/Moscow,Sretensky Bulvar Metro Station,Sretensky Bulvar Metro Station,metro station,1,55.7669878,37.6400865,True,Nominatim (OSM-Core:node/666528523)
 moscow_wikitravel.txt,Wikitravel,websites,https://wikitravel.org/en/Moscow,St. Clement's Church (Zamoskvorechye),St Clement's Church,religious site,1,55.74083333,37.62888889,True,wiki:en:27688887
-moscow_wikitravel.txt,Wikitravel,websites,https://wikitravel.org/en/Moscow,Stanislavsky and Nemirovich-Danchenko Music Theatre,Stanislavsky and Nemirovich-Danchenko Music Theatre,theatre,1,55.76472222,37.61055556,True,wiki:en:16588020
+moscow_wikitravel.txt,Wikitravel,websites,https://wikitravel.org/en/Moscow,Stanislavsky and Nemirovich-Danchenko Theatre,Stanislavsky and Nemirovich-Danchenko Music Theatre,theatre,1,55.76,37.61333333,True,wiki:en:2781904
 moscow_wikitravel.txt,Wikitravel,websites,https://wikitravel.org/en/Moscow,State Historical Museum,State History Museum,museum,1,55.755,37.6181,True,wiki:en:806516
 moscow_wikitravel.txt,Wikitravel,websites,https://wikitravel.org/en/Moscow,State Tretyakov Gallery,Tretyakov Gallery,museum,6,55.7413613,37.6202196,True,Nominatim (OSM-Core:relation/1907261)
 moscow_wikitravel.txt,Wikitravel,websites,https://wikitravel.org/en/Moscow,Taganskaya Metro Station,Taganskaya,metro station,2,55.741665,37.6513234,True,Nominatim (OSM-Core:node/296045315)
@@ -734,16 +735,17 @@ moscow_wikitravel.txt,Wikitravel,websites,https://wikitravel.org/en/Moscow,Tvers
 moscow_wikitravel.txt,Wikitravel,websites,https://wikitravel.org/en/Moscow,Tverskaya Street,Tverskaya Street,street,1,55.7666301,37.6017971,True,Nominatim (OSM-Core:way/25059730)
 moscow_wikitravel.txt,Wikitravel,websites,https://wikitravel.org/en/Moscow,Universitet Metro Station,Universitet,metro station,1,55.6926632,37.5332847,True,Nominatim (OSM-Core:node/309752494)
 moscow_wikitravel.txt,Wikitravel,websites,https://wikitravel.org/en/Moscow,VDNKh,VDNKh exhibition centre,exhibition center,1,55.8209553,37.6412006,True,Nominatim (OSM-Core:node/5202107574)
-moscow_wikitravel.txt,Wikitravel,websites,https://wikitravel.org/en/Moscow,VDNKh Space Pavilion,VDNKh Space Museum,museum,1,55.82972222,37.63222222,True,wiki:en:2494109
 moscow_wikitravel.txt,Wikitravel,websites,https://wikitravel.org/en/Moscow,Varvarka Street,Varvarka Street,street,7,55.7529106,37.6318912,True,Nominatim (OSM-Core:way/30777123)
 moscow_wikitravel.txt,Wikitravel,websites,https://wikitravel.org/en/Moscow,Volkhonka Street,ulitsa Volkhonka,street,1,55.7456412,37.6046616,True,Nominatim (OSM-Core:way/45048843)
 moscow_wikitravel.txt,Wikitravel,websites,https://wikitravel.org/en/Moscow,Vorobyovy Gory Metro Station,Vorob'evy gory Metro Station; Vorobyovy Gory,metro station,3,55.7103322,37.559289,True,Nominatim (OSM-Core:node/297335182)
+moscow_wikitravel.txt,Wikitravel,websites,https://wikitravel.org/en/Moscow,Vostochny Railway Station,Vostochniy / Eastern,train station,4,55.8029676,37.7472964,True,Nominatim (OSM-Core:relation/18154818)
 moscow_wikitravel.txt,Wikitravel,websites,https://wikitravel.org/en/Moscow,Vozdvizhenka Street,Vozdvizhenka,street,1,55.7516631,37.6095344,True,Nominatim (OSM-Core:node/3170285115)
 moscow_wikitravel.txt,Wikitravel,websites,https://wikitravel.org/en/Moscow,Vykhino Metro Station,Vykhino metro station,metro station,1,55.7156444,37.8179229,True,Nominatim (OSM-Core:node/253016895)
 moscow_wikitravel.txt,Wikitravel,websites,https://wikitravel.org/en/Moscow,Vystavochnaya Metro Station,Vystavochnaya Metro station,metro station,1,55.7500874,37.5413666,True,Nominatim (OSM-Core:node/253045735)
 moscow_wikitravel.txt,Wikitravel,websites,https://wikitravel.org/en/Moscow,Yaroslavsky Railway Terminal,Yaroslavsky,train station,2,55.7784041,37.6567616,True,Nominatim (OSM-Core:node/473887668)
 moscow_wikitravel.txt,Wikitravel,websites,https://wikitravel.org/en/Moscow,Yauza River,Yauza River,river,1,55.74722222,37.64027778,True,wiki:en:428396
-moscow_wikitravel.txt,Wikitravel,websites,https://wikitravel.org/en/Moscow,Zamoskvorechye District,Zamoskvorechye district,district,1,55.7357158,37.6345719,True,Nominatim (OSM-Core:relation/1255942)
+moscow_wikitravel.txt,Wikitravel,websites,https://wikitravel.org/en/Moscow,Yeliseyevsky Gastronom,Yeliseev Grocery Store,landmark,1,55.76416667,37.60694444,True,wiki:en:77850213
+moscow_wikitravel.txt,Wikitravel,websites,https://wikitravel.org/en/Moscow,Zamoskvorechye,Zamoskvorechye district,district,1,55.7357158,37.6345719,True,Nominatim (OSM-Core:relation/1255942)
 moscow_wikivoyage.txt,Wikivoyage,websites,https://en.wikivoyage.org/wiki/Moscow,Arbatskaya Metro Station,Arbatskaya,metro station,3,55.752095,37.6069779,True,Nominatim (OSM-Core:node/242546476)
 moscow_wikivoyage.txt,Wikivoyage,websites,https://en.wikivoyage.org/wiki/Moscow,Begovaya Metro Station,Begovaya,railway station,1,55.7737161,37.5466565,True,Nominatim (OSM-Core:node/296959508)
 moscow_wikivoyage.txt,Wikivoyage,websites,https://en.wikivoyage.org/wiki/Moscow,Belorussky Railway Terminal,Belorussky Railway Terminal,railway station,2,55.77638889,37.58027778,True,wiki:en:8392086
@@ -774,7 +776,7 @@ moscow_wikivoyage.txt,Wikivoyage,websites,https://en.wikivoyage.org/wiki/Moscow,
 moscow_wikivoyage.txt,Wikivoyage,websites,https://en.wikivoyage.org/wiki/Moscow,Lunarium Museum,Lunarium Museum,museum,1,55.7610315,37.5836102,True,Nominatim (OSM-Core:node/3501050337)
 moscow_wikivoyage.txt,Wikivoyage,websites,https://en.wikivoyage.org/wiki/Moscow,Luzhniki Olympic Complex,Luzhniki aka Kristall skating ring,sports venue,1,55.718484,37.5508158,True,Nominatim (OSM-Core:relation/2818897)
 moscow_wikivoyage.txt,Wikivoyage,websites,https://en.wikivoyage.org/wiki/Moscow,Mayakovskaya Metro Station,Mayakovskaya,metro station,2,55.7701709,37.5950872,True,Nominatim (OSM-Core:node/291687455)
-moscow_wikivoyage.txt,Wikivoyage,websites,https://en.wikivoyage.org/wiki/Moscow,Monument to the Defense of Moscow,monument to the Defense of Moscow,monument,1,55.75638889,37.60444444,True,wiki:en:703217
+moscow_wikivoyage.txt,Wikivoyage,websites,https://en.wikivoyage.org/wiki/Moscow,Monument to the Defense of Moscow,monument to the Defense of Moscow,monument,1,55.8227898,37.6397485,True,Nominatim (OSM-Core:relation/18440666)
 moscow_wikivoyage.txt,Wikivoyage,websites,https://en.wikivoyage.org/wiki/Moscow,Moscow Canal,Moscow Canal,canal,1,55.6722064,37.7053862,True,Nominatim (OSM-Core:way/32743527)
 moscow_wikivoyage.txt,Wikivoyage,websites,https://en.wikivoyage.org/wiki/Moscow,Moscow Circus on Tsvetnoy Boulevard,Moscow Nikulin Circus,circus/venue,1,55.77055556,37.61972222,True,wiki:en:4498278
 moscow_wikivoyage.txt,Wikivoyage,websites,https://en.wikivoyage.org/wiki/Moscow,Moscow House of Books,Dom Knigi,landmark,1,55.7531324,37.5953577,True,Nominatim (OSM-Core:way/35814576)
@@ -813,6 +815,7 @@ moscow_wikivoyage.txt,Wikivoyage,websites,https://en.wikivoyage.org/wiki/Moscow,
 moscow_wikivoyage.txt,Wikivoyage,websites,https://en.wikivoyage.org/wiki/Moscow,Yaroslavsky Railway Terminal,Yaroslavsky,train station,2,55.7784041,37.6567616,True,Nominatim (OSM-Core:node/473887668)
 moscow_wikivoyage.txt,Wikivoyage,websites,https://en.wikivoyage.org/wiki/Moscow,Yauza River,Yauza River; Yauza,river,2,55.74722222,37.64027778,True,wiki:en:428396
 moscow_wikivoyage.txt,Wikivoyage,websites,https://en.wikivoyage.org/wiki/Moscow,Yugo-Zapadnaya Metro Station,Yugo-Zapadnaya metro station,metro station,1,55.6636469,37.4832189,True,Nominatim (OSM-Core:node/309752486)
+moscow_wikivoyage.txt,Wikivoyage,websites,https://en.wikivoyage.org/wiki/Moscow,Yuzhnye Vorota Bus Station,Intercity bus station Yuznye Vorota; Автостанция Южные Ворота,bus station,2,55.6218817,37.786345,True,Nominatim (OSM-Core:way/389746072)
 moscow_with_kids_nextination.txt,Nextination (Kids),websites,https://nextination.es/blog/russia-en/what-to-do-in-moscow-with-kids/,Akademicheskaya Metro Station,metro station Akademicheskaya,metro station,1,55.6878077,37.5735148,True,Nominatim (OSM-Core:node/282413851)
 moscow_with_kids_nextination.txt,Nextination (Kids),websites,https://nextination.es/blog/russia-en/what-to-do-in-moscow-with-kids/,Arbatskaya Metro Station,Arbatskaya,metro station,1,55.752095,37.6069779,True,Nominatim (OSM-Core:node/242546476)
 moscow_with_kids_nextination.txt,Nextination (Kids),websites,https://nextination.es/blog/russia-en/what-to-do-in-moscow-with-kids/,Botanichesky Lane,Botanicheskiy Pereulok,street,1,55.7701,37.5958,True,wiki:en:2244121
@@ -821,6 +824,7 @@ moscow_with_kids_nextination.txt,Nextination (Kids),websites,https://nextination
 moscow_with_kids_nextination.txt,Nextination (Kids),websites,https://nextination.es/blog/russia-en/what-to-do-in-moscow-with-kids/,Danilovsky Market,Danilovsky Market,market,1,55.7185453,37.6185349,True,Nominatim (OSM-Core:way/232394737)
 moscow_with_kids_nextination.txt,Nextination (Kids),websites,https://nextination.es/blog/russia-en/what-to-do-in-moscow-with-kids/,Depo Food Mall,Bô,restaurant,1,55.7801899,37.5929982,True,Nominatim (OSM-Core:relation/9297088)
 moscow_with_kids_nextination.txt,Nextination (Kids),websites,https://nextination.es/blog/russia-en/what-to-do-in-moscow-with-kids/,Dmitry Ulyanov Street,street Dmitry Ulyanov,street,1,55.6833448,37.5856321,True,Nominatim (OSM-Core:way/1585280965)
+moscow_with_kids_nextination.txt,Nextination (Kids),websites,https://nextination.es/blog/russia-en/what-to-do-in-moscow-with-kids/,Experimentanium Science Museum,Experimentarium,museum,1,55.808587,37.5116921,True,Nominatim (OSM-Core:node/3454298447)
 moscow_with_kids_nextination.txt,Nextination (Kids),websites,https://nextination.es/blog/russia-en/what-to-do-in-moscow-with-kids/,Gorky Park,Gorky Park,park,2,55.7270939,37.6002408,True,Nominatim (OSM-Core:relation/2791365)
 moscow_with_kids_nextination.txt,Nextination (Kids),websites,https://nextination.es/blog/russia-en/what-to-do-in-moscow-with-kids/,Great Moscow State Circus,Moscow State Circus,circus,2,55.6944598,37.5402394,True,Nominatim (OSM-Core:way/155217637)
 moscow_with_kids_nextination.txt,Nextination (Kids),websites,https://nextination.es/blog/russia-en/what-to-do-in-moscow-with-kids/,Hotel Ukraina,old Hotel Ukraine; hotel Radisson,hotel,2,55.7514562,37.5654894,True,Nominatim (OSM-Core:relation/3889572)

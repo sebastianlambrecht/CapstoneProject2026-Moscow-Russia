@@ -14,8 +14,8 @@ discover_moscow_visitor_guide.txt,Discover Moscow,Garden Ring,55.7750692,37.6326
 discover_moscow_visitor_guide.txt,Discover Moscow,Hotel Metropol Moscow,55.7584264,37.621488,1
 discover_moscow_visitor_guide.txt,Discover Moscow,Iberian Gate,55.7556544,37.6180114,1
 discover_moscow_visitor_guide.txt,Discover Moscow,Khamovniki,55.729229,37.5729484,1
-discover_moscow_visitor_guide.txt,Discover Moscow,Khitrovskaya Square,55.7525,37.64277778,1
-discover_moscow_visitor_guide.txt,Discover Moscow,Khokhlovskaya Square,55.75111111,37.62833333,1
+discover_moscow_visitor_guide.txt,Discover Moscow,Khitrovka,55.7525,37.64277778,1
+discover_moscow_visitor_guide.txt,Discover Moscow,Khokhlovskaya Square,55.7583365,37.6464105,1
 discover_moscow_visitor_guide.txt,Discover Moscow,Kitai-Gorod Wall,55.75583333,37.62388889,1
 discover_moscow_visitor_guide.txt,Discover Moscow,Kitay-Gorod Metro Station,55.7556518,37.6335649,2
 discover_moscow_visitor_guide.txt,Discover Moscow,Kropotkinskaya Metro Station,55.7454302,37.603807,1
@@ -453,7 +453,7 @@ moscow_wikipedia.txt,Wikipedia,Moscow Conservatory,55.7562765,37.6054314,1
 moscow_wikipedia.txt,Wikipedia,Moscow Engineering Physics Institute,55.650479,37.6658341,1
 moscow_wikipedia.txt,Wikipedia,Moscow International Business Center,55.7455635,37.5344448,3
 moscow_wikipedia.txt,Wikipedia,Moscow International House of Music,55.7332548,37.6446183,1
-moscow_wikipedia.txt,Wikipedia,Moscow Jewelry Factory,55.76055556,37.61972222,1
+moscow_wikipedia.txt,Wikipedia,Moscow Jewelry Factory,55.6817901,37.630842,1
 moscow_wikipedia.txt,Wikipedia,Moscow Kremlin,55.7516212,37.618122,9
 moscow_wikipedia.txt,Wikipedia,Moscow Manege,55.7534654,37.6123262,1
 moscow_wikipedia.txt,Wikipedia,Moscow State Institute of International Relations,55.6725952,37.4857089,1
@@ -488,7 +488,7 @@ moscow_wikipedia.txt,Wikipedia,Profsoyuznaya Metro Station,55.6779304,37.5629043
 moscow_wikipedia.txt,Wikipedia,Pushkin State Museum of Fine Arts,55.74702889,37.60602889,1
 moscow_wikipedia.txt,Wikipedia,Red Square,55.7535908,37.6215013,6
 moscow_wikipedia.txt,Wikipedia,Rizhsky Railway Terminal,55.79277778,37.6325,1
-moscow_wikipedia.txt,Wikipedia,Russian Academy of Sciences headquarters,55.7108089,37.5789699,1
+moscow_wikipedia.txt,Wikipedia,Russian Academy of Sciences,55.7108089,37.5789699,1
 moscow_wikipedia.txt,Wikipedia,Russian State Library,55.7516631,37.6095344,1
 moscow_wikipedia.txt,Wikipedia,Saint Basil's Cathedral,55.7524736,37.6231624,3
 moscow_wikipedia.txt,Wikipedia,Savyolovskaya Metro Station,55.7924879,37.5888159,1
@@ -577,12 +577,12 @@ moscow_wikitravel.txt,Wikitravel,Chkalovskaya Metro Station,55.7567019,37.656997
 moscow_wikitravel.txt,Wikitravel,Church of St. Barbara on Varvarka,55.75583333,37.62388889,1
 moscow_wikitravel.txt,Wikitravel,Church of St. George on Pskov Hill,55.75,37.6158,1
 moscow_wikitravel.txt,Wikitravel,Church of the Ascension (Kolomenskoye),55.6672684,37.6707849,2
+moscow_wikitravel.txt,Wikitravel,Cosmonautics and Aviation Centre,55.82972222,37.63222222,1
 moscow_wikitravel.txt,Wikitravel,Derbenevskaya Street,55.7175334,37.6433584,1
 moscow_wikitravel.txt,Wikitravel,Diamond Fund,55.749614,37.613758,2
 moscow_wikitravel.txt,Wikitravel,Domodedovskaya Metro Station,55.6108547,37.7187413,4
 moscow_wikitravel.txt,Wikitravel,Dormition Cathedral,55.7509249,37.6170669,1
 moscow_wikitravel.txt,Wikitravel,Dostoevskaya Metro Station,55.7816,37.6151,1
-moscow_wikitravel.txt,Wikitravel,Eliseyevsky Store,55.75888889,37.58055556,1
 moscow_wikitravel.txt,Wikitravel,Frunzenskaya Metro Station,55.7268793,37.57833,1
 moscow_wikitravel.txt,Wikitravel,GUM Department Store,55.7547031,37.6214378,1
 moscow_wikitravel.txt,Wikitravel,Garage Museum of Contemporary Art,55.7279251,37.6017678,1
@@ -593,7 +593,7 @@ moscow_wikitravel.txt,Wikitravel,Great Kremlin Palace,55.7502042,37.6162129,2
 moscow_wikitravel.txt,Wikitravel,Great Moscow State Circus,55.6944598,37.5402394,1
 moscow_wikitravel.txt,Wikitravel,Hermitage Garden,55.7707449,37.6090326,1
 moscow_wikitravel.txt,Wikitravel,Hotel Ukraina,55.7514562,37.5654894,2
-moscow_wikitravel.txt,Wikitravel,House with Animals,55.72569444,37.67347222,1
+moscow_wikitravel.txt,Wikitravel,House with Animals,55.7599542,37.6444193,1
 moscow_wikitravel.txt,Wikitravel,Institute of Russian Realist Art,55.72,37.65,1
 moscow_wikitravel.txt,Wikitravel,Ivan the Great Bell Tower,55.7507151,37.6182122,3
 moscow_wikitravel.txt,Wikitravel,Izmaylovo Kremlin,55.77694444,37.74666667,4
@@ -617,7 +617,7 @@ moscow_wikitravel.txt,Wikitravel,Kremlin Armoury,55.75166667,37.61777778,1
 moscow_wikitravel.txt,Wikitravel,Krestyanskaya Square,55.7331,37.6673,1
 moscow_wikitravel.txt,Wikitravel,Kropotkinskaya Metro Station,55.7454302,37.603807,5
 moscow_wikitravel.txt,Wikitravel,Krymskaya Embankment,55.7332901,37.6000252,1
-moscow_wikitravel.txt,Wikitravel,Krymsky Val Street,55.7309816,37.6097997,1
+moscow_wikitravel.txt,Wikitravel,Krymsky Val,55.7309816,37.6097997,1
 moscow_wikitravel.txt,Wikitravel,Kurskaya Metro Station,55.7571978,37.6593319,3
 moscow_wikitravel.txt,Wikitravel,Kursky Railway Terminal,55.7575,37.66056,2
 moscow_wikitravel.txt,Wikitravel,Kutuzovskaya Metro Station,55.7399906,37.5343862,1
@@ -636,7 +636,7 @@ moscow_wikitravel.txt,Wikitravel,Lunarium Museum,55.7610315,37.5836102,1
 moscow_wikitravel.txt,Wikitravel,Luzhkov Bridge,55.7443494,37.6186517,2
 moscow_wikitravel.txt,Wikitravel,Luzhniki Olympic Complex,55.718484,37.5508158,1
 moscow_wikitravel.txt,Wikitravel,Malaya Bronnaya Street,55.764494,37.5927148,1
-moscow_wikitravel.txt,Wikitravel,Malenkovskaya Railway Station,55.77638889,37.58027778,1
+moscow_wikitravel.txt,Wikitravel,Malenkovskaya Railway Station,55.8143703,37.6576384,1
 moscow_wikitravel.txt,Wikitravel,Maly Theatre,55.7597497,37.6206313,2
 moscow_wikitravel.txt,Wikitravel,Maryina Roshcha Metro Station,55.7955236,37.6163058,1
 moscow_wikitravel.txt,Wikitravel,Mayakovskaya Metro Station,55.7701709,37.5950872,4
@@ -656,7 +656,7 @@ moscow_wikitravel.txt,Wikitravel,Moscow Museum of Modern Art,55.7664263,37.57629
 moscow_wikitravel.txt,Wikitravel,Moscow Satire Theatre,55.7683955,37.595425,1
 moscow_wikitravel.txt,Wikitravel,Moscow Zoo,55.7633736,37.5763218,2
 moscow_wikitravel.txt,Wikitravel,Moskva River,55.74667,37.61222,7
-moscow_wikitravel.txt,Wikitravel,Moskva-3 Railway Station,55.77638889,37.58027778,1
+moscow_wikitravel.txt,Wikitravel,Moskva-3 Railway Station,55.7786219,37.6727186,1
 moscow_wikitravel.txt,Wikitravel,Mossovet Theatre,55.7680642,37.5966898,1
 moscow_wikitravel.txt,Wikitravel,Museum of Soviet Arcade Machines,55.8337789,37.6267796,1
 moscow_wikitravel.txt,Wikitravel,Muzeon Park of Arts,55.7353919,37.6073423,3
@@ -699,6 +699,7 @@ moscow_wikitravel.txt,Wikitravel,Red Square,55.7535908,37.6215013,15
 moscow_wikitravel.txt,Wikitravel,Rizhskaya Metro Station,55.7937015,37.6364976,1
 moscow_wikitravel.txt,Wikitravel,Rizhsky Railway Terminal,55.79277778,37.6325,1
 moscow_wikitravel.txt,Wikitravel,Russian State Library,55.7516631,37.6095344,1
+moscow_wikitravel.txt,Wikitravel,Rzhevskie Baths,55.7867506,37.6312642,1
 moscow_wikitravel.txt,Wikitravel,Saint Basil's Cathedral,55.7524736,37.6231624,2
 moscow_wikitravel.txt,Wikitravel,Salaryevo Metro Station,55.621922,37.4241868,1
 moscow_wikitravel.txt,Wikitravel,Sanduny Baths,55.7640642,37.6202171,1
@@ -717,7 +718,7 @@ moscow_wikitravel.txt,Wikitravel,Spasskaya Tower,55.752544,37.621425,1
 moscow_wikitravel.txt,Wikitravel,Sportivnaya Metro Station,55.7233833,37.5642133,1
 moscow_wikitravel.txt,Wikitravel,Sretensky Bulvar Metro Station,55.7669878,37.6400865,1
 moscow_wikitravel.txt,Wikitravel,St. Clement's Church (Zamoskvorechye),55.74083333,37.62888889,1
-moscow_wikitravel.txt,Wikitravel,Stanislavsky and Nemirovich-Danchenko Music Theatre,55.76472222,37.61055556,1
+moscow_wikitravel.txt,Wikitravel,Stanislavsky and Nemirovich-Danchenko Theatre,55.76,37.61333333,1
 moscow_wikitravel.txt,Wikitravel,State Historical Museum,55.755,37.6181,1
 moscow_wikitravel.txt,Wikitravel,State Tretyakov Gallery,55.7413613,37.6202196,6
 moscow_wikitravel.txt,Wikitravel,Taganskaya Metro Station,55.741665,37.6513234,2
@@ -734,16 +735,17 @@ moscow_wikitravel.txt,Wikitravel,Tverskaya Metro Station,55.7648953,37.606313,6
 moscow_wikitravel.txt,Wikitravel,Tverskaya Street,55.7666301,37.6017971,1
 moscow_wikitravel.txt,Wikitravel,Universitet Metro Station,55.6926632,37.5332847,1
 moscow_wikitravel.txt,Wikitravel,VDNKh,55.8209553,37.6412006,1
-moscow_wikitravel.txt,Wikitravel,VDNKh Space Pavilion,55.82972222,37.63222222,1
 moscow_wikitravel.txt,Wikitravel,Varvarka Street,55.7529106,37.6318912,7
 moscow_wikitravel.txt,Wikitravel,Volkhonka Street,55.7456412,37.6046616,1
 moscow_wikitravel.txt,Wikitravel,Vorobyovy Gory Metro Station,55.7103322,37.559289,3
+moscow_wikitravel.txt,Wikitravel,Vostochny Railway Station,55.8029676,37.7472964,4
 moscow_wikitravel.txt,Wikitravel,Vozdvizhenka Street,55.7516631,37.6095344,1
 moscow_wikitravel.txt,Wikitravel,Vykhino Metro Station,55.7156444,37.8179229,1
 moscow_wikitravel.txt,Wikitravel,Vystavochnaya Metro Station,55.7500874,37.5413666,1
 moscow_wikitravel.txt,Wikitravel,Yaroslavsky Railway Terminal,55.7784041,37.6567616,2
 moscow_wikitravel.txt,Wikitravel,Yauza River,55.74722222,37.64027778,1
-moscow_wikitravel.txt,Wikitravel,Zamoskvorechye District,55.7357158,37.6345719,1
+moscow_wikitravel.txt,Wikitravel,Yeliseyevsky Gastronom,55.76416667,37.60694444,1
+moscow_wikitravel.txt,Wikitravel,Zamoskvorechye,55.7357158,37.6345719,1
 moscow_wikivoyage.txt,Wikivoyage,Arbatskaya Metro Station,55.752095,37.6069779,3
 moscow_wikivoyage.txt,Wikivoyage,Begovaya Metro Station,55.7737161,37.5466565,1
 moscow_wikivoyage.txt,Wikivoyage,Belorussky Railway Terminal,55.77638889,37.58027778,2
@@ -774,7 +776,7 @@ moscow_wikivoyage.txt,Wikivoyage,Lomonosov Moscow State University,55.701189,37.
 moscow_wikivoyage.txt,Wikivoyage,Lunarium Museum,55.7610315,37.5836102,1
 moscow_wikivoyage.txt,Wikivoyage,Luzhniki Olympic Complex,55.718484,37.5508158,1
 moscow_wikivoyage.txt,Wikivoyage,Mayakovskaya Metro Station,55.7701709,37.5950872,2
-moscow_wikivoyage.txt,Wikivoyage,Monument to the Defense of Moscow,55.75638889,37.60444444,1
+moscow_wikivoyage.txt,Wikivoyage,Monument to the Defense of Moscow,55.8227898,37.6397485,1
 moscow_wikivoyage.txt,Wikivoyage,Moscow Canal,55.6722064,37.7053862,1
 moscow_wikivoyage.txt,Wikivoyage,Moscow Circus on Tsvetnoy Boulevard,55.77055556,37.61972222,1
 moscow_wikivoyage.txt,Wikivoyage,Moscow House of Books,55.7531324,37.5953577,1
@@ -813,6 +815,7 @@ moscow_wikivoyage.txt,Wikivoyage,VDNKh,55.8209553,37.6412006,1
 moscow_wikivoyage.txt,Wikivoyage,Yaroslavsky Railway Terminal,55.7784041,37.6567616,2
 moscow_wikivoyage.txt,Wikivoyage,Yauza River,55.74722222,37.64027778,2
 moscow_wikivoyage.txt,Wikivoyage,Yugo-Zapadnaya Metro Station,55.6636469,37.4832189,1
+moscow_wikivoyage.txt,Wikivoyage,Yuzhnye Vorota Bus Station,55.6218817,37.786345,2
 moscow_with_kids_nextination.txt,Nextination (Kids),Akademicheskaya Metro Station,55.6878077,37.5735148,1
 moscow_with_kids_nextination.txt,Nextination (Kids),Arbatskaya Metro Station,55.752095,37.6069779,1
 moscow_with_kids_nextination.txt,Nextination (Kids),Botanichesky Lane,55.7701,37.5958,1
@@ -821,6 +824,7 @@ moscow_with_kids_nextination.txt,Nextination (Kids),Central Children's Store on 
 moscow_with_kids_nextination.txt,Nextination (Kids),Danilovsky Market,55.7185453,37.6185349,1
 moscow_with_kids_nextination.txt,Nextination (Kids),Depo Food Mall,55.7801899,37.5929982,1
 moscow_with_kids_nextination.txt,Nextination (Kids),Dmitry Ulyanov Street,55.6833448,37.5856321,1
+moscow_with_kids_nextination.txt,Nextination (Kids),Experimentanium Science Museum,55.808587,37.5116921,1
 moscow_with_kids_nextination.txt,Nextination (Kids),Gorky Park,55.7270939,37.6002408,2
 moscow_with_kids_nextination.txt,Nextination (Kids),Great Moscow State Circus,55.6944598,37.5402394,2
 moscow_with_kids_nextination.txt,Nextination (Kids),Hotel Ukraina,55.7514562,37.5654894,2

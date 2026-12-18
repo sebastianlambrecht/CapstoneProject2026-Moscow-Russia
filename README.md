@@ -29,15 +29,14 @@ CapstoneProject2026-Moscow-Russia/
 │   │   ├── moscow_llm_descriptions.xlsx               # 6-sheet Excel template (diccionary + 5 models; 7 columns incl. place_names & named_entities)
 │   │   ├── moscow_llm_descriptions_original_raw.xlsx  # Same 6-sheet workbook preserving unmodified raw API descriptions
 │   │   ├── moscow_llm_descriptions.csv                # Flat 1,440-row CSV of all cleaned LLM descriptions + entity lists
-│   │   ├── moscow_llm_place_names.csv                 # Cleaned & normalized places per iteration with coordinates (29,795 rows)
-│   │   ├── moscow_llm_place_names_moscow_only.csv     # Spatially filtered in-Moscow subset with non-null coordinates (29,473 rows)
-│   │   └── moscow_llm_named_entities.csv              # Cleaned & normalized non-geographic named entities per iteration (17,919 rows)
+│   │   ├── moscow_llm_place_names.csv                 # Cleaned & normalized places per iteration with coordinates (29,786 rows)
+│   │   ├── moscow_llm_place_names_moscow_only.csv     # Spatially filtered in-Moscow subset with non-null coordinates (29,559 rows)
+│   │   └── moscow_llm_named_entities.csv              # Cleaned & normalized non-geographic named entities per iteration (17,881 rows)
 │   └── human/
-│       ├── moscow_human_descriptions.xlsx             # 22 individual human sources + diccionary sheet (incl. place_names & named_entities)
-│       ├── moscow_human_descriptions.csv              # Flat 22-row CSV with source URLs, cleaned texts, and entity lists
+│       ├── moscow_human_descriptions.csv              # Flat 22-row CSV with source URLs, full untruncated cleaned texts, and entity lists
 │       ├── moscow_human_place_names.csv               # Cleaned & normalized places per source with coordinates (974 rows)
-│       ├── moscow_human_place_names_moscow_only.csv   # Spatially filtered in-Moscow subset with non-null coordinates (850 rows)
-│       ├── moscow_human_named_entities.csv            # Cleaned & normalized named entities per source (1,638 rows)
+│       ├── moscow_human_place_names_moscow_only.csv   # Spatially filtered in-Moscow subset with non-null coordinates (854 rows)
+│       ├── moscow_human_named_entities.csv            # Cleaned & normalized named entities per source (1,636 rows)
 │       ├── original_texts/                            # 22 original verbatim .txt files (18 websites + 4 Reddit threads)
 │       └── preprocessed_texts/                        # 22 cleaned .txt files used for extraction and embeddings
 └── results/
@@ -75,18 +74,18 @@ All LLM descriptions were generated using the standardized course prompt templat
 | `gpt-5.5` | GPT-5.5 (T=1.5) | `1.5` | `none` | 500 | 80 | 371.4 | 16.9 | 6.6 |
 | `gpt-5.5` | GPT-5.5 (R=low) | `default` | `low` | 1500 | 80 | 348.9 | 13.7 | 6.5 |
 | `gpt-5.5` | GPT-5.5 (R=med) | `default` | `medium` | 4000 | 80 | 874.2 | 30.6 | 13.9 |
-| `gpt-5.5` | GPT-5.5 (R=high) | `default` | `high` | 4000 | 80 | 1049.8 | 44.4 | 21.2 |
+| `gpt-5.5` | GPT-5.5 (R=high) | `default` | `high` | 4000 | 80 | 1049.8 | 44.4 | 21.1 |
 | `gpt-5.5` | GPT-5.5 (R=xhigh) | `default` | `xhigh` | 4000 | 80 | 1007.1 | 42.2 | 19.6 |
-| `claude-opus-4-8` | Claude 4.8 (R=low) | `default` | `low` | 1500 | 80 | 244.2 | 7.4 | 6.2 |
+| `claude-opus-4-8` | Claude 4.8 (R=low) | `default` | `low` | 1500 | 80 | 244.2 | 7.4 | 6.1 |
 | `claude-opus-4-8` | Claude 4.8 (R=med) | `default` | `medium` | 4000 | 80 | 649.6 | 21.6 | 17.1 |
 | `claude-opus-4-8` | Claude 4.8 (R=high) | `default` | `high` | 4000 | 80 | 688.5 | 21.4 | 17.3 |
 | `claude-opus-4-8` | Claude 4.8 (R=xhigh) | `default` | `xhigh` | 4000 | 80 | 741.0 | 23.4 | 19.2 |
-| `gemini-3.5-flash` | Gemini 3.5 (R=min) | `default` | `minimal` | 1500 | 80 | 551.6 | 19.0 | 12.5 |
+| `gemini-3.5-flash` | Gemini 3.5 (R=min) | `default` | `minimal` | 1500 | 80 | 551.6 | 19.0 | 12.4 |
 | `gemini-3.5-flash` | Gemini 3.5 (R=low) | `default` | `low` | 1500 | 80 | 455.6 | 15.3 | 10.3 |
-| `gemini-3.5-flash` | Gemini 3.5 (R=med) | `default` | `medium` | 4000 | 80 | 546.7 | 16.8 | 12.6 |
+| `gemini-3.5-flash` | Gemini 3.5 (R=med) | `default` | `medium` | 4000 | 80 | 546.7 | 16.8 | 12.5 |
 | `gemini-3.5-flash` | Gemini 3.5 (R=high) | `default` | `high` | 4000 | 80 | 538.1 | 16.8 | 13.1 |
 | `Mistral-Large-3` | Mistral Large 3 | `default` | `default` | 1500 | 80 | 353.9 | 9.7 | 8.3 |
-| `sonar-reasoning-pro` | Sonar Reasoning Pro | `default` | `default` | 4000 | 80 | 801.5 | 26.9 | 18.7 |
+| `sonar-reasoning-pro` | Sonar Reasoning Pro | `default` | `default` | 4000 | 80 | 801.5 | 26.9 | 18.6 |
 
 ### 3.2 Human-Generated Descriptions (`22` Individual Sources)
 
@@ -96,7 +95,7 @@ All human sources are kept as **individual sources** without artificial canonica
 |---|---|---|---:|---:|---:|---:|---|
 | Wikipedia | `moscow_wikipedia.txt` | `websites` | 15,394 | 15,167 | 217 | 427 | https://en.wikipedia.org/wiki/Moscow |
 | Britannica | `moscow_britannica.txt` | `websites` | 1,211 | 1,211 | 6 | 34 | https://www.britannica.com/place/Moscow |
-| Wikivoyage | `moscow_wikivoyage.txt` | `websites` | 9,026 | 8,864 | 103 | 195 | https://en.wikivoyage.org/wiki/Moscow |
+| Wikivoyage | `moscow_wikivoyage.txt` | `websites` | 9,026 | 8,864 | 103 | 194 | https://en.wikivoyage.org/wiki/Moscow |
 | Wikitravel | `moscow_wikitravel.txt` | `websites` | 11,793 | 11,587 | 228 | 284 | https://wikitravel.org/en/Moscow |
 | Discover Moscow | `discover_moscow_visitor_guide.txt` | `websites` | 2,467 | 2,467 | 61 | 50 | https://discover.moscow/a-first-time-visitors-guide-to-moscow |
 | Discover Russia | `discover_russia_moscow.txt` | `websites` | 98 | 98 | 0 | 0 | https://discoverrussia.travel/cities/moscow |
@@ -109,7 +108,7 @@ All human sources are kept as **individual sources** without artificial canonica
 | Mos.ru (Longevity) | `moscow_seniors_longevity_activities.txt` | `websites` | 643 | 643 | 0 | 24 | https://www.mos.ru/en/news/item/79342073/ |
 | Express to Russia (Cathedral) | `moscow_christian_cathedral_christ_saviour.txt` | `websites` | 1,475 | 1,465 | 22 | 46 | https://www.expresstorussia.com/guide/moscow_cathedral_of_christ.html |
 | Facts & Details (Monasteries) | `moscow_christian_orthodox_monasteries_worship.txt` | `websites` | 7,082 | 7,024 | 77 | 228 | https://factsanddetails.com/russia/Places/sub9_9a/entry-7024.html |
-| European Press (Islam) | `moscow_muslim_community_friday_prayers.txt` | `websites` | 3,818 | 3,817 | 6 | 113 | https://www.europeanpressprize.com/article/forbidden-islam/ |
+| European Press (Islam) | `moscow_muslim_community_friday_prayers.txt` | `websites` | 3,818 | 3,817 | 6 | 112 | https://www.europeanpressprize.com/article/forbidden-islam/ |
 | Eurasianet (Ramadan) | `moscow_muslim_ramadan_cathedral_mosque.txt` | `websites` | 764 | 764 | 4 | 19 | https://eurasianet.org/world-cup-opens-in-russia-as-ramadan-comes-to-a-close |
 | OneVasco (Hindu Temples) | `moscow_hindu_temples_onevasco.txt` | `websites` | 845 | 845 | 9 | 22 | https://blog.onevasco.com/temples/russia |
 | Reddit 1 (Central) | `moscow_reddit_1_central_neighborhoods.txt` | `reddit` | 461 | 459 | 26 | 0 | https://www.reddit.com/r/Moscow/comments/15s05ih/help_me_in_choosing_a_neighborhood_to_live_in/ |
@@ -151,7 +150,7 @@ All human sources are kept as **individual sources** without artificial canonica
 ## 5. Methodology & Important Analytical Notes
 
 1. **Preprocessing:** Raw LLM texts were cleaned in a separate preprocessed copy to strip Markdown formatting (`**`, `#`), LaTeX math wrappers, and Perplexity Sonar citation brackets (`[1]`) while preserving the raw workbook untouched. Human web texts were stripped of navigation/footer boilerplate into `preprocessed_texts/`.
-2. **Place & Named-Entity Extraction:** Extracted consistently using `gpt-5.5` with medium reasoning for the first 800 place name rows and no reasoning for the rest. Every mention was regex-verified against its source text to obtain exact `occurrences`, spelling/casing variants were unified, and geographic places were strictly separated from non-geographic named entities (`0` shared terms across `910` LLM places / `4,165` LLM named entities and `569` human places / `1,355` human named entities).
+2. **Place & Named-Entity Extraction:** Extracted consistently using `gpt-5.5` (no extractor mixing). Every mention was regex-verified against its source text to obtain exact `occurrences`, spelling/casing variants were unified, and geographic places were strictly separated from non-geographic named entities (`0` shared terms across `821` LLM places / `4,133` LLM named entities and `568` human places / `1,353` human named entities).
 3. **Geocoding & Spatial Signature (KDE):** Coordinates were grounded exclusively via bounded OpenStreetMap Nominatim and Wikipedia GeoData API (zero guessed/hardcoded coordinates). Gaussian KDE maps (`1,400 m` bandwidth in `EPSG:3857`) are **frequency-weighted by `occurrences`** (`112` mandatory LLM maps + `20` individual human-source maps + `1` overall human baseline map).
 4. **Semantic Signature & AI–Human Alignment:**
    - **Jaccard Similarity:** Strictly **unweighted** (`|S1 ∩ S2| / |S1 ∪ S2|`, presence/absence of unique entities). LLM within-perspective consistency averages all 10 iteration pairs; AI–human cells average the 5 LLM iterations against each individual human source.
